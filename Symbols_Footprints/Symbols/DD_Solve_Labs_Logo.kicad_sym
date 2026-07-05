@@ -1,0 +1,369 @@
+(kicad_symbol_lib
+	(version 20241209)
+	(generator "kicad_symbol_editor")
+	(generator_version "9.0")
+	(symbol "D+D_Solve_Labs_Logo_Cu"
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "Logo"
+			(at 9.906 0.254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D+D Solve Labs"
+			(at 9.906 5.842 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Logo:DD_Solve_Labs_Logo_Cu"
+			(at 0 10.922 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "D+D Solve Labs Logo on copper layer"
+			(at -0.254 -4.064 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Layer" "Top-Bot-Cu"
+			(at 0 -10.668 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+			)
+		)
+		(symbol "D+D_Solve_Labs_Logo_Cu_0_1"
+			(rectangle
+				(start -7.112 6.604)
+				(end -5.334 -3.048)
+				(stroke
+					(width 0)
+					(type default)
+					(color 128 128 128 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -6.858 -4.572)
+				(end -3.81 -5.588)
+				(stroke
+					(width 0)
+					(type default)
+					(color 0 0 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -5.842 -3.556)
+				(end -4.826 -6.604)
+				(stroke
+					(width 0)
+					(type default)
+					(color 0 0 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -5.588 6.604)
+				(end 1.27 4.826)
+				(stroke
+					(width 0)
+					(type default)
+					(color 128 128 128 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -5.334 -1.27)
+				(end -3.556 -3.048)
+				(stroke
+					(width 0)
+					(type default)
+					(color 128 128 128 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -3.048 3.048)
+				(end -1.27 -6.604)
+				(stroke
+					(width 0)
+					(type default)
+					(color 255 114 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 3.048)
+				(end 0.762 1.27)
+				(stroke
+					(width 0)
+					(type default)
+					(color 255 114 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.826)
+				(end 5.334 -6.604)
+				(stroke
+					(width 0)
+					(type default)
+					(color 255 114 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -0.762 -1.27)
+				(end 1.27 -3.048)
+				(stroke
+					(width 0)
+					(type default)
+					(color 128 128 128 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 5.08)
+				(end 3.048 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+					(color 128 128 128 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 1.27 6.604)
+				(mid 2.5272 6.0832)
+				(end 3.048 4.826)
+				(stroke
+					(width 0)
+					(type default)
+					(color 128 128 128 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 3.048 -1.27)
+				(mid 2.5272 -2.5272)
+				(end 1.27 -3.048)
+				(stroke
+					(width 0)
+					(type default)
+					(color 128 128 128 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 3.556 3.048)
+				(end 5.588 1.27)
+				(stroke
+					(width 0)
+					(type default)
+					(color 255 114 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 5.334 1.524)
+				(end 7.112 -4.826)
+				(stroke
+					(width 0)
+					(type default)
+					(color 255 114 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 7.112 -4.826)
+				(mid 6.5912 -6.0832)
+				(end 5.334 -6.604)
+				(stroke
+					(width 0)
+					(type default)
+					(color 255 114 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 5.588 3.048)
+				(mid 6.6656 2.6016)
+				(end 7.112 1.524)
+				(stroke
+					(width 0)
+					(type default)
+					(color 255 114 0 1)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "D+D_Solve_Labs_Logo_Cu_1_1"
+			(polyline
+				(pts
+					(xy -8.89 -6.858) (xy -8.89 6.604)
+				)
+				(stroke
+					(width 1)
+					(type solid)
+					(color 38 48 35 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -7.112 8.382) (xy 7.112 8.382)
+				)
+				(stroke
+					(width 1)
+					(type solid)
+					(color 38 48 35 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -7.112 -8.636) (xy 7.366 -8.636)
+				)
+				(stroke
+					(width 1)
+					(type solid)
+					(color 38 48 35 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -8.89 6.604)
+				(mid -8.3692 7.8612)
+				(end -7.112 8.382)
+				(stroke
+					(width 1)
+					(type solid)
+					(color 38 48 35 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -7.112 -8.636)
+				(mid -8.3692 -8.1152)
+				(end -8.89 -6.858)
+				(stroke
+					(width 1)
+					(type solid)
+					(color 38 48 35 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 7.112 8.382)
+				(mid 8.3692 7.8612)
+				(end 8.89 6.604)
+				(stroke
+					(width 1)
+					(type solid)
+					(color 38 48 35 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 8.89 -6.858)
+				(mid 8.3692 -8.1152)
+				(end 7.112 -8.636)
+				(stroke
+					(width 1)
+					(type solid)
+					(color 38 48 35 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 8.89 -6.858) (xy 8.89 6.604)
+				)
+				(stroke
+					(width 1)
+					(type solid)
+					(color 38 48 35 1)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

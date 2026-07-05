@@ -1,0 +1,28 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1c8b8076-e11c-476d-8f03-09baa7de9b89")
+	(paper "A4")
+	(title_block
+		(title "${PROJECT} - ${BOARD} - ${SHEETPATH} - ${VERSION}")
+		(date "2025-12-23")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "${EMAIL}")
+		(comment 2 "${M_DESIGNER}")
+		(comment 3 "${E_DESIGNER}")
+	)
+	(lib_symbols)
+	(text "${SHEETNAME} - ${BOARD} - ${VERSION} - REV. ${REVISION} - page ${#}/${##}"
+		(exclude_from_sim no)
+		(at 150.876 19.304 0)
+		(effects
+			(font
+				(size 5 5)
+				(color 38 48 35 1)
+			)
+		)
+		(uuid "977cc385-51d6-40d6-be6c-f61026603140")
+	)
+)

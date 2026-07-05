@@ -1,0 +1,237 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "697fb022-5940-4b61-91e2-cbc2508a1610")
+	(paper "A4")
+	(lib_symbols)
+	(text_box "LEGEND"
+		(exclude_from_sim no)
+		(at 18.288 154.94 0)
+		(size 60.198 38.862)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.6)
+				(bold yes)
+				(color 255 114 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "90bc75f6-95f7-4b3e-8e9f-a6e1ffca24b7")
+	)
+	(wire
+		(pts
+			(xy 52.07 189.23) (xy 72.39 189.23)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(uuid "17141ecc-3e9c-44f2-aae9-992b3cb5971d")
+	)
+	(wire
+		(pts
+			(xy 20.32 177.8) (xy 40.64 177.8)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(uuid "a321ca8b-278f-4849-a3cb-c6d315d77002")
+	)
+	(wire
+		(pts
+			(xy 20.32 189.23) (xy 40.64 189.23)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(uuid "a8dca0a3-09c6-484d-b805-f1ee8db7e130")
+	)
+	(wire
+		(pts
+			(xy 52.07 166.37) (xy 72.39 166.37)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(uuid "e5c7950c-97af-4f3c-8866-e8558c11a1b7")
+	)
+	(wire
+		(pts
+			(xy 52.07 177.8) (xy 72.39 177.8)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(uuid "ea7579c2-8083-4f09-b930-55b31b60e2bf")
+	)
+	(wire
+		(pts
+			(xy 20.32 166.37) (xy 40.64 166.37)
+		)
+		(stroke
+			(width 0.5)
+			(type default)
+		)
+		(uuid "fd83f77b-23c4-4bbc-9150-f87429ac031e")
+	)
+	(label "VSS"
+		(at 20.32 189.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d80b5ff-49a5-4a16-af70-6d4cc6abc954")
+		(property "Netclass" "PWR-"
+			(at 20.32 191.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(label "DIFF-PAIRS"
+		(at 52.07 177.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "40483f3f-a3e4-432c-b984-d30c31597ec5")
+		(property "Netclass" "DIFF_PAIR"
+			(at 52.07 179.935 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(label "VCC"
+		(at 20.32 166.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "52a964fb-5917-4805-8cba-6376313d01f2")
+		(property "Netclass" "PWR+"
+			(at 20.32 168.505 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(label "Z-CTRL"
+		(at 52.07 166.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8440cb63-8698-4a50-ac41-35a5b700ee56")
+		(property "Netclass" "Z-CTRL"
+			(at 52.07 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(label "GND"
+		(at 20.32 177.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5e54d92-5d91-4a02-aeee-bc8046b62e02")
+		(property "Netclass" "GND"
+			(at 20.32 179.935 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(label "DIGITAL"
+		(at 52.07 189.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f237a407-ea32-4a44-962f-cbc2522d4c4b")
+		(property "Netclass" "DIGITAL"
+			(at 52.07 191.365 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+)

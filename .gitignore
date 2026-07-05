@@ -1,0 +1,15 @@
+/DD_RF-Couplers-backups
+/Project_editing_files
+/.history
+*.kicad_prl
+*-cache.lib
+*-cache.kicad_sch
+.fp-info-cache
+*.kicad_sch.lck
+*.kicad_pcb.lck
+*.log
+*.raw
+*.dat
+*.plt
+*.dat
+*.pyc

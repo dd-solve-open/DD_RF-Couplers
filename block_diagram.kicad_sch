@@ -1,0 +1,160 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "07c52a37-2283-4c92-9c36-36f41f96eb86")
+	(paper "A4")
+	(title_block
+		(title "${PROJECT} - ${BOARD} - ${SHEETPATH} - ${VERSION}")
+		(date "2025-12-23")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+		(comment 1 "${EMAIL}")
+		(comment 2 "${M_DESIGNER}")
+		(comment 3 "${E_DESIGNER}")
+	)
+	(lib_symbols)
+	(text "${SHEETNAME} - ${BOARD} - ${VERSION} - REV. ${REVISION} - page ${#}/${##}"
+		(exclude_from_sim no)
+		(at 153.162 22.098 0)
+		(effects
+			(font
+				(size 5 5)
+				(color 38 48 35 1)
+			)
+		)
+		(uuid "6d2bfb9a-b833-409f-a343-0dfc8fbb3d11")
+	)
+	(text_box "Block 2"
+		(exclude_from_sim no)
+		(at 122.174 81.534 0)
+		(size 22.606 21.844)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(color 255 114 0 1)
+			)
+			(href "#3")
+		)
+		(uuid "a8495ead-4120-447e-b639-b2d7cfebfac8")
+	)
+	(text_box "Block 1"
+		(exclude_from_sim no)
+		(at 87.376 81.28 0)
+		(size 22.606 21.844)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(color 255 114 0 1)
+			)
+			(href "#3")
+		)
+		(uuid "d946ceb2-e441-40bb-8090-305a0ea7db62")
+	)
+	(polyline
+		(pts
+			(xy 109.982 91.694) (xy 121.92 91.694)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(uuid "17236254-90bb-433f-9612-14ee3606b6dc")
+	)
+	(polyline
+		(pts
+			(xy 144.78 91.948) (xy 156.718 91.948)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(uuid "3bf812ab-297a-4d42-b342-086668021934")
+	)
+	(polyline
+		(pts
+			(xy 121.158 91.186) (xy 121.158 92.202)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(uuid "653e607f-d61f-4585-8b10-5b7ed2cde2f5")
+	)
+	(polyline
+		(pts
+			(xy 121.92 91.694) (xy 121.158 91.186)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(uuid "6fbe3c4e-3eaa-40d0-8638-1f79f3bf2d2a")
+	)
+	(polyline
+		(pts
+			(xy 155.956 92.456) (xy 156.718 91.948)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(uuid "a8b8d62a-4e24-49df-b640-81da7c3fa258")
+	)
+	(polyline
+		(pts
+			(xy 155.956 91.44) (xy 155.956 92.456)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(uuid "d54c5f82-fa92-4460-b7a1-367407c24fb8")
+	)
+	(polyline
+		(pts
+			(xy 156.718 91.948) (xy 155.956 91.44)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(uuid "d6a20d0b-7e0c-4d09-8eb2-e44573437400")
+	)
+	(polyline
+		(pts
+			(xy 121.158 92.202) (xy 121.92 91.694)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(uuid "f1afe2a0-3df7-4302-ba39-e4b1093ac69a")
+	)
+)

@@ -1,0 +1,8 @@
+{
+  "workbench.colorCustomizations": {
+    "tab.activeBackground": "#263043",
+    "tab.activeForeground": "#ff7200",
+    "tab.inactiveForeground": "#808080",
+     "editor.background": "#263043"
+    }
+}

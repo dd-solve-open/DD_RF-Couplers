@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "D+D Solve Labs Logo")(type "KiCad")(uri "${KIPRJMOD}/Symbols_Footprints/Symbols/DD_Solve_Labs_Logo.kicad_sym")(options "")(descr "D+D Solve Labs Logo"))
+  (lib (name "D+D Solve Labs Labels")(type "KiCad")(uri "${KIPRJMOD}/Symbols_Footprints/Symbols/DD_Solve_Labs_Labels.kicad_sym")(options "")(descr "D+D Solve Labs Labels"))
+)

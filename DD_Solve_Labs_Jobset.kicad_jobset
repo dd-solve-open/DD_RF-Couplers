@@ -1,0 +1,530 @@
+{
+  "jobs": [
+    {
+      "description": "Export PDF --> Fabrication_Outputs/PDF",
+      "id": "7cb82827-d70a-4a33-b150-249d796effee",
+      "settings": {
+        "black_and_white": false,
+        "color_theme": "D+D Solve Labs",
+        "description": "",
+        "drawing_sheet": "",
+        "format": "pdf",
+        "hpgl_page_size": "default",
+        "hpgl_pen_size": 1.0,
+        "hpgl_plot_origin": "A3",
+        "min_pen_width": 847,
+        "output_dir": "",
+        "page_size": "auto",
+        "pdf_hierarchical_links": true,
+        "pdf_metadata": true,
+        "pdf_property_popups": true,
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "use_background_color": true
+      },
+      "type": "sch_export_plot_pdf"
+    },
+    {
+      "description": "Generate bill of materials --> Fabrication_Outputs/BOM",
+      "id": "401aae98-141a-44db-a3dd-4960a56b3b24",
+      "settings": {
+        "bom_format_preset_name": "",
+        "bom_preset_name": "DD_Solve_BOM",
+        "description": "",
+        "exclude_dnp": false,
+        "field_delimiter": "",
+        "fields_group_by": [
+          "Value",
+          "${DNP}"
+        ],
+        "fields_labels": [
+          "#",
+          "Reference",
+          "Qty",
+          "Value",
+          "Footprint",
+          "Manufacturer Number",
+          "Supplier Part Number",
+          "Description",
+          "Layer",
+          "DNP",
+          "Datasheet",
+          "Link"
+        ],
+        "fields_ordered": [
+          "${ITEM_NUMBER}",
+          "Reference",
+          "${QUANTITY}",
+          "Value",
+          "Footprint",
+          "Manufacturer Number",
+          "Supplier Part Number",
+          "__Description",
+          "__Layer",
+          "${DNP}",
+          "Datasheet",
+          "Link"
+        ],
+        "filter_string": "",
+        "include_excluded_from_bom": false,
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "output_filename": "BOM.csv",
+        "ref_delimiter": "",
+        "ref_range_delimiter": "",
+        "sort_asc": true,
+        "sort_field": "${ITEM_NUMBER}",
+        "string_delimiter": ""
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "Export Gerbers --> Fabrication_Outputs/GBR",
+      "id": "ecdf44bd-3175-497d-9996-3caa7a569a33",
+      "settings": {
+        "black_and_white": true,
+        "create_gerber_job_file": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "",
+        "disable_aperture_macros": false,
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "hide_dnp_footprints_on_fab_layers": false,
+        "include_netlist_attributes": true,
+        "layers": [
+          "B.Cu",
+          "B.Mask",
+          "B.SilkS",
+          "In30.Cu",
+          "In29.Cu",
+          "In28.Cu",
+          "In27.Cu",
+          "In26.Cu",
+          "In25.Cu",
+          "In24.Cu",
+          "In23.Cu",
+          "In22.Cu",
+          "In21.Cu",
+          "In20.Cu",
+          "In19.Cu",
+          "In18.Cu",
+          "In17.Cu",
+          "In16.Cu",
+          "In15.Cu",
+          "In14.Cu",
+          "In13.Cu",
+          "In12.Cu",
+          "In11.Cu",
+          "In10.Cu",
+          "In9.Cu",
+          "In8.Cu",
+          "In7.Cu",
+          "In6.Cu",
+          "In5.Cu",
+          "In4.Cu",
+          "In3.Cu",
+          "In2.Cu",
+          "In1.Cu",
+          "F.Cu",
+          "F.Mask",
+          "F.SilkS",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "",
+        "plot_drawing_sheet": false,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "precision": 5,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "use_protel_file_extension": true,
+        "use_x2_format": true
+      },
+      "type": "pcb_export_gerbers"
+    },
+    {
+      "description": "Export drill data --> Fabrication_Outputs/GBR",
+      "id": "a91d4c07-71c2-4858-a185-250001f1e214",
+      "settings": {
+        "description": "",
+        "drill_origin": "abs",
+        "excellon.combine_pth_npth": true,
+        "excellon.minimal_header": false,
+        "excellon.mirror_y": false,
+        "excellon.oval_drill_route": false,
+        "format": "excellon",
+        "generate_map": false,
+        "gerber_precision": 5,
+        "map_format": "gerberx2",
+        "output_dir": "",
+        "units": "in",
+        "zero_format": "decimal"
+      },
+      "type": "pcb_export_drill"
+    },
+    {
+      "description": "Export position data --> Fabrication_Outputs/POS",
+      "id": "ecdffba3-e0ba-4be2-b2d4-efa3914e0691",
+      "settings": {
+        "description": "",
+        "exclude_dnp": false,
+        "exclude_footprints_with_th": false,
+        "format": "ascii",
+        "gerber_board_edge": true,
+        "negate_bottom_x": false,
+        "output_filename": "",
+        "side": "both",
+        "single_file": false,
+        "smd_only": false,
+        "units": "mm",
+        "use_drill_place_file_origin": true
+      },
+      "type": "pcb_export_pos"
+    },
+    {
+      "description": "Export Top Assembly PDF --> Fabrication_Outputs/POS/TOP",
+      "id": "64ff6be3-cfe3-4326-8d56-b703971c7443",
+      "settings": {
+        "back_fp_property_popups": true,
+        "black_and_white": false,
+        "color_theme": "",
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "",
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "front_fp_property_popups": true,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "layers": [
+          "In30.Cu",
+          "In29.Cu",
+          "In28.Cu",
+          "In27.Cu",
+          "In26.Cu",
+          "In25.Cu",
+          "In24.Cu",
+          "In23.Cu",
+          "In22.Cu",
+          "In21.Cu",
+          "In20.Cu",
+          "In19.Cu",
+          "In18.Cu",
+          "In17.Cu",
+          "In16.Cu",
+          "In15.Cu",
+          "In14.Cu",
+          "In13.Cu",
+          "In12.Cu",
+          "In11.Cu",
+          "In10.Cu",
+          "In9.Cu",
+          "In8.Cu",
+          "In7.Cu",
+          "In6.Cu",
+          "In5.Cu",
+          "F.CrtYd",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "",
+        "pdf_gen_mode": "one-page-per-layer-one-file",
+        "pdf_metadata": true,
+        "plot_drawing_sheet": true,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "single_document": true,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false
+      },
+      "type": "pcb_export_pdf"
+    },
+    {
+      "description": "Export Bottom Assembly PDF --> Fabrication_Outputs/POS/BOT",
+      "id": "de88dfc8-515a-414b-8036-4f9a9b660468",
+      "settings": {
+        "back_fp_property_popups": true,
+        "black_and_white": false,
+        "color_theme": "",
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "",
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "front_fp_property_popups": true,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "layers": [
+          "B.CrtYd",
+          "In30.Cu",
+          "In29.Cu",
+          "In28.Cu",
+          "In27.Cu",
+          "In26.Cu",
+          "In25.Cu",
+          "In24.Cu",
+          "In23.Cu",
+          "In22.Cu",
+          "In21.Cu",
+          "In20.Cu",
+          "In19.Cu",
+          "In18.Cu",
+          "In17.Cu",
+          "In16.Cu",
+          "In15.Cu",
+          "In14.Cu",
+          "In13.Cu",
+          "In12.Cu",
+          "In11.Cu",
+          "In10.Cu",
+          "In9.Cu",
+          "In8.Cu",
+          "In7.Cu",
+          "In6.Cu",
+          "In5.Cu",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "",
+        "pdf_gen_mode": "one-page-per-layer-one-file",
+        "pdf_metadata": true,
+        "plot_drawing_sheet": true,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "single_document": true,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false
+      },
+      "type": "pcb_export_pdf"
+    },
+    {
+      "description": "Export Silkscreen DXF --> Fabrication_Outputs/CAD/DXF",
+      "id": "064ead25-ff5f-4411-aba9-25f0b4e8ec16",
+      "settings": {
+        "black_and_white": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "",
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "gen_mode": "multi",
+        "hide_dnp_footprints_on_fab_layers": false,
+        "layers": [
+          "B.SilkS",
+          "In30.Cu",
+          "In29.Cu",
+          "In28.Cu",
+          "In27.Cu",
+          "In26.Cu",
+          "In25.Cu",
+          "In24.Cu",
+          "In23.Cu",
+          "In22.Cu",
+          "In21.Cu",
+          "In20.Cu",
+          "In19.Cu",
+          "In18.Cu",
+          "In17.Cu",
+          "In16.Cu",
+          "In15.Cu",
+          "In14.Cu",
+          "In13.Cu",
+          "In12.Cu",
+          "In11.Cu",
+          "In10.Cu",
+          "In9.Cu",
+          "In8.Cu",
+          "In7.Cu",
+          "In6.Cu",
+          "In5.Cu",
+          "F.SilkS"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "",
+        "plot_drawing_sheet": false,
+        "plot_footprint_values": true,
+        "plot_graphic_items_using_contours": false,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "polygon_mode": true,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "units": "mm",
+        "use_drill_origin": false
+      },
+      "type": "pcb_export_dxf"
+    },
+    {
+      "description": "Export Outline PDF  --> Fabrication_Outputs/PDF",
+      "id": "ff30345d-ba94-4f44-9b7a-eda7c15c3bdd",
+      "settings": {
+        "back_fp_property_popups": true,
+        "black_and_white": false,
+        "color_theme": "",
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "",
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "front_fp_property_popups": true,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "layers": [
+          "In30.Cu",
+          "In29.Cu",
+          "In28.Cu",
+          "In27.Cu",
+          "In26.Cu",
+          "In25.Cu",
+          "In24.Cu",
+          "In23.Cu",
+          "In22.Cu",
+          "In21.Cu",
+          "In20.Cu",
+          "In19.Cu",
+          "In18.Cu",
+          "In17.Cu",
+          "In16.Cu",
+          "In15.Cu",
+          "In14.Cu",
+          "In13.Cu",
+          "In12.Cu",
+          "In11.Cu",
+          "In10.Cu",
+          "In9.Cu",
+          "In8.Cu",
+          "In7.Cu",
+          "In6.Cu",
+          "In5.Cu",
+          "Dwgs.User",
+          "Cmts.User",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "",
+        "pdf_gen_mode": "one-page-per-layer-one-file",
+        "pdf_metadata": true,
+        "plot_drawing_sheet": false,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "single_document": true,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false
+      },
+      "type": "pcb_export_pdf"
+    },
+    {
+      "description": "Export iBOM --> Fabrication_Outputs/BOM",
+      "id": "efe77163-3c32-44bb-9b8c-915a221a6289",
+      "settings": {
+        "command": "python \"${KICAD9_3RD_PARTY}/plugins/org_openscopeproject_InteractiveHtmlBom/generate_interactive_bom.py\" --dest-dir \"Fabrication_Outputs/BOM\" --name-format \"%f_ibom\" --no-browser --extra-fields \"MPN,Manufacturer\" --dnp-field \"kicad_dnp\" --extra-data-file ${PROJECTNAME}.kicad_pcb ${PROJECTNAME}.kicad_pcb",
+        "description": "",
+        "ignore_exit_code": true,
+        "output_filename": "error.log",
+        "record_output": false
+      },
+      "type": "special_execute"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "Schematic: PDF",
+      "id": "b47b3845-dc2b-411b-bc31-282a05ea8f7b",
+      "only": [
+        "7cb82827-d70a-4a33-b150-249d796effee"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}\\Fabrication_Outputs\\PDF\\"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Schematic: BOM",
+      "id": "0265d749-d0cb-483c-bf34-ca424ff95c81",
+      "only": [
+        "401aae98-141a-44db-a3dd-4960a56b3b24",
+        "efe77163-3c32-44bb-9b8c-915a221a6289"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}\\Fabrication_Outputs\\BOM\\"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "PCB: GBR / DRL",
+      "id": "368cdf9c-7b0d-4d55-90e0-7350fd2edcfc",
+      "only": [
+        "ecdf44bd-3175-497d-9996-3caa7a569a33",
+        "a91d4c07-71c2-4858-a185-250001f1e214"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}\\Fabrication_Outputs\\GBR\\"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "PCB: POS",
+      "id": "7c0fa035-3d11-4425-8b7e-5fd635acf7cc",
+      "only": [
+        "ecdffba3-e0ba-4be2-b2d4-efa3914e0691"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}\\Fabrication_Outputs\\POS"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "PCB: ASSEMBLY TOP",
+      "id": "890b5f75-c64a-447d-8552-c47763e3c735",
+      "only": [
+        "64ff6be3-cfe3-4326-8d56-b703971c7443"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}\\Fabrication_Outputs\\POS\\TOP"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "PCB: ASSEMBLY BOTTOM",
+      "id": "0f55f75d-7a23-4095-8226-19d6cb523806",
+      "only": [
+        "de88dfc8-515a-414b-8036-4f9a9b660468"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}\\Fabrication_Outputs\\POS\\BOT\\"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "PCB Outline",
+      "id": "c14c3c30-0fbb-4b74-9850-d0cd2d4920fe",
+      "only": [
+        "ff30345d-ba94-4f44-9b7a-eda7c15c3bdd"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}\\Fabrication_Outputs\\PDF\\"
+      },
+      "type": "folder"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Company Logo") (type "KiCad") (uri "${KIPRJMOD}/Symbols_Footprints/Footprints/company_logo") (options "") (descr "Company logos"))
+	(lib (name "DD_Solve_Labs_Logo") (type "KiCad") (uri "${KIPRJMOD}/Symbols_Footprints/Footprints/DD_Solve_Labs/DD_Solve_Labs_Logo.pretty") (options "") (descr ""))
+	(lib (name "DD_Solve_Labs_Labels") (type "KiCad") (uri "${KIPRJMOD}/Symbols_Footprints/Footprints/DD_Solve_Labs/DD_Solve_Labs_Labels.pretty") (options "") (descr ""))
+	(lib (name "Jumpers") (type "KiCad") (uri "${KICAD10_TEMPLATE_DIR}/Symbols_Footprints/Footprints/Jumper.pretty") (options "Jumper accessories") (descr ""))
+)

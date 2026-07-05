@@ -1,0 +1,17 @@
+body.light-mode {
+  --color-text: #263043;              /* Main text color */
+  --color-background: #ffffff;        /* Document background color */
+  --color-border: #808080;            /* Border color for elements */
+  --color-accent: #ff7200;            /* Accent color for links and highlights */
+  --color-image-background: #ffffff;  /* Background color for images */
+  --title-block-text: #263043;        /* Text color in the title block */
+}
+
+body.dark-mode {
+  --color-text: #ffffff;              /* Main text color */
+  --color-background: #263043;        /* Document background color */
+  --color-border: #ffffff;            /* Border color for elements */
+  --color-accent: #ff7200;            /* Accent color for links and highlights */
+  --color-image-background: #263043;  /* Background color for images */
+  --title-block-text: #ffffff;        /* Text color in the title block */
+}
