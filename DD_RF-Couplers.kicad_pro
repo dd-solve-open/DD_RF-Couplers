@@ -260,7 +260,11 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
+    "pinned_footprint_libs": [
+      "DD_Solve_Labs_Labels",
+      "DD_Solve_Labs_Logo",
+      "RF-Couplers"
+    ],
     "pinned_symbol_libs": [
       "RF-Couplers",
       "D+D Solve Labs Labels",
@@ -424,6 +428,22 @@
       {
         "netclass": "Z-CTRL",
         "pattern": "/Couplers scheme/U4"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/D1"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/D2"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/D3"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/D4"
       }
     ]
   },
