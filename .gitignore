@@ -14,3 +14,5 @@
 *.dat
 *.pyc
 *.net
+*.bak
+*.lck
