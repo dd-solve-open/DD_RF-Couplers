@@ -3565,7 +3565,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "RF-Couplers:Lange_6dB_900MHz_H1.275mm"
 			(at 145.8113 52.324 0)
 			(hide yes)
 			(show_name no)
@@ -3588,6 +3588,39 @@
 			)
 		)
 		(property "Description" "Lange Coupler Symbol"
+			(at 146.0653 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" "D+D Solve Labs design"
+			(at 146.0653 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 146.0653 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
 			(at 146.0653 63.5 0)
 			(hide yes)
 			(show_name no)

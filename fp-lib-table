@@ -5,5 +5,4 @@
 	(lib (name "DD_Solve_Labs_Labels") (type "KiCad") (uri "${KIPRJMOD}/Symbols_Footprints/Footprints/DD_Solve_Labs/DD_Solve_Labs_Labels.pretty") (options "") (descr ""))
 	(lib (name "Jumpers") (type "KiCad") (uri "${KICAD10_TEMPLATE_DIR}/Symbols_Footprints/Footprints/Jumper.pretty") (options "Jumper accessories") (descr ""))
 	(lib (name "RF-Couplers") (type "KiCad") (uri "${KIPRJMOD}/Symbols_Footprints/Footprints/RF-Couplers.pretty") (options "") (descr ""))
-	(lib (name "RF-Couplers") (type "KiCad") (uri "${KIPRJMOD}/Symbols_Footprints/Footprints/RF-Couplers.pretty") (options "") (descr ""))
 )
