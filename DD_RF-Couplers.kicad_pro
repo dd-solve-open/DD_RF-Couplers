@@ -711,7 +711,7 @@
         "uuid": "c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R1-12,#PWR14-25",
     "variants": []
   },
   "sheets": [
