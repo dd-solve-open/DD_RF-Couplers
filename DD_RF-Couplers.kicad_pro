@@ -752,6 +752,7 @@
     "BOARD": "Couplers",
     "CHECK_DATE": "YYYY-MM-DD",
     "COMPANY": "D+D Solve Labs GmbH",
+    "CU_CUT": "0.03",
     "DESIGNER": "F. Paolo D'Aleo",
     "DESIGN_DATE": "2026-07-06",
     "EMAIL": "info@dd-solve.com",
