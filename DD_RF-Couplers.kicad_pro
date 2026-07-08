@@ -670,6 +670,10 @@
       {
         "netclass": "Z-CTRL",
         "pattern": "/Couplers scheme/D4"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/CAL"
       }
     ]
   },
