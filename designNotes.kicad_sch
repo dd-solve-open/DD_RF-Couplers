@@ -107,14 +107,15 @@
 		)
 		(uuid "a07be032-9f3a-40eb-b812-8406e14e4912")
 	)
-	(text_box "L_via ~ 1 nH (pad diameter = 0.8 mm, hole diameter = 0.4 mm) >> Lres, L Trace\n\nf = 900 MHz -> XL = 2pi*f*L_via = 5.62 Ohm\n\nXc is parallel to the termination resistor -> there is no influence from all packages\n\nXL is in series therefore modifies the reflection coefficient. \n\nrho = (ZL - Z0)/(ZL + Z0) = 5.62 / (55.62) ~ -20 dB "
+	(text_box "L_{via} ~ 1 nH (pad diameter = 0.8 mm, hole diameter = 0.4 mm) >> L_{RES}, L_{Trace}\n\nf_{0} = 900 MHz -> XL = 2pi*f*L_{via} = 5.62 Ohm\n\nX_{C} is parallel to the termination resistor -> there is no influence from all packages\n\nX_{L} is in series therefore modifies the reflection coefficient. \n\nrho = (Z_{L} - Z_{0})/(Z_{L} + Z_{0}) = 5.62 / (55.62) ~ -20 dB "
 		(exclude_from_sim no)
 		(at 129.794 55.626 0)
-		(size 115.824 21.1972)
+		(size 115.951 21.1972)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
 			(type solid)
+			(color 255 114 0 1)
 		)
 		(fill
 			(type none)
@@ -128,7 +129,7 @@
 		)
 		(uuid "46434f01-7439-4e3f-bd8b-b4694f960636")
 	)
-	(text_box "Z0 = 50 Ohm, h = 0.2104 + 1.065, er =4.57, w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Ze = 69.37 Ohm, Zo = 36.04 Ohm -> w = 1.98 mm (1.98 + ${CU_CUT}), s = 0.26 mm (0.26 - ${CU_CUT})\n\n\n"
+	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er =4.57, w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 69.37 Ohm, Z_{0} = 36.04 Ohm -> w = 1.98 mm (1.98 + ${CU_CUT}), s = 0.26 mm (0.26 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
 		(at 29.21 117.2328 0)
 		(size 90.424 10.5292)
@@ -136,6 +137,7 @@
 		(stroke
 			(width 0)
 			(type solid)
+			(color 255 114 0 1)
 		)
 		(fill
 			(type none)
@@ -149,7 +151,7 @@
 		)
 		(uuid "4cda558e-d464-4acc-99cc-a70146f9b40e")
 	)
-	(text_box "Z0 = 50 Ohm, h = 0.2104 + 1.065, er = 4.57 --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Ze = 123.78 Ohm, Zo = 79.85 Ohm -> w = 0.50 mm (0.50 + ${CU_CUT}), s = 1.01 mm (1.01 - ${CU_CUT})\n\n\n"
+	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er = 4.57 --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 123.78 Ohm, Z_{o} = 79.85 Ohm -> w = 0.50 mm (0.50 + ${CU_CUT}), s = 1.01 mm (1.01 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
 		(at 29.21 102.5008 0)
 		(size 90.424 10.5292)
@@ -157,6 +159,7 @@
 		(stroke
 			(width 0)
 			(type solid)
+			(color 255 114 0 1)
 		)
 		(fill
 			(type none)
@@ -170,7 +173,7 @@
 		)
 		(uuid "5afe7c4f-083f-43c9-ad16-d2b8ba15a7e5")
 	)
-	(text_box "Z0 = 50 Ohm, h = 0.2104 + 1.065, --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 6 dB -> Ze = 142.67 Ohm, Zo = 67.88 Ohm -> w = 0.45 mm (0.45 + ${CU_CUT}), s = 0.47 mm (0.47 - ${CU_CUT})\n\n\n"
+	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 6 dB -> Z_{e} = 142.67 Ohm, Z_{o} = 67.88 Ohm -> w = 0.45 mm (0.45 + ${CU_CUT}), s = 0.47 mm (0.47 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
 		(at 29.21 87.5148 0)
 		(size 90.424 10.5292)
@@ -178,6 +181,7 @@
 		(stroke
 			(width 0)
 			(type solid)
+			(color 255 114 0 1)
 		)
 		(fill
 			(type none)
@@ -191,7 +195,7 @@
 		)
 		(uuid "dbc408fc-8cff-41b5-add8-3e862090c706")
 	)
-	(text_box "f0 = 900 MHz, \ner = (4.4*0.21+3.8*1.065)/3 = 4.57\nL = Lambda/4 --> Lambda = 4*L\ner_eff = 3.43\nv = c/sqrt(er_eff) = Lambda * f0 = 4*L*f0 --> L = c/[4*sqrt(er)*f0] ~ 45 mm (45 - ${CU_CUT})\n\n\n"
+	(text_box "f_{0} = 900 MHz, \ner = (4.4*0.21+3.8*1.065)/3 = 4.57\nL = Lambda/4 --> Lambda = 4*L\ner_{eff} = 3.43\nv = c/sqrt(er_{eff}) = Lambda * f_{0} = 4*L*f_{0} --> L = c/[4*sqrt(er)*f_{0}] ~ 45 mm (45 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
 		(at 29.464 69.7348 0)
 		(size 90.424 14.7964)
@@ -199,6 +203,7 @@
 		(stroke
 			(width 0)
 			(type solid)
+			(color 255 114 0 1)
 		)
 		(fill
 			(type none)
@@ -220,6 +225,7 @@
 			(stroke
 				(width 0)
 				(type solid)
+				(color 255 114 0 1)
 			)
 		)
 		(separators
@@ -228,9 +234,10 @@
 			(stroke
 				(width 0)
 				(type solid)
+				(color 255 114 0 1)
 			)
 		)
-		(column_widths 8.89 15.24 14.732 14.478 12.446 24.13 12.954 12.954)
+		(column_widths 8.89 15.24 14.732 14.478 12.446 24.765 12.954 12.446)
 		(row_heights 2.794 2.794 2.794 2.794)
 		(uuid "707c944d-655c-4038-b045-ac9374867b06")
 		(cells
@@ -310,7 +317,7 @@
 				)
 				(uuid "51f90495-98d6-4f22-8f15-50555de8bc8b")
 			)
-			(table_cell "Cres [pF]"
+			(table_cell "C_{RES} [pF]"
 				(exclude_from_sim no)
 				(at 183.134 43.18 0)
 				(size 12.446 2.794)
@@ -329,10 +336,10 @@
 				)
 				(uuid "40a94ee7-7f52-4a4b-b690-72f4131b2815")
 			)
-			(table_cell "XCres [Ohm] f=900 MHz"
+			(table_cell "XC_{RES} [Ohm] f_{0}=900 MHz"
 				(exclude_from_sim no)
 				(at 195.58 43.18 0)
-				(size 24.13 2.794)
+				(size 24.765 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -348,9 +355,9 @@
 				)
 				(uuid "c424ba78-0b57-4f2b-975e-567e385f1492")
 			)
-			(table_cell "Lres [nH]"
+			(table_cell "L_{RES} [nH]"
 				(exclude_from_sim no)
-				(at 219.71 43.18 0)
+				(at 220.345 43.18 0)
 				(size 12.954 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -367,10 +374,10 @@
 				)
 				(uuid "52986bca-69b2-4dea-a98d-f1a8c40acdb0")
 			)
-			(table_cell "L Trace [nH]"
+			(table_cell "L_{Trace} [nH]"
 				(exclude_from_sim no)
-				(at 232.664 43.18 0)
-				(size 12.954 2.794)
+				(at 233.299 43.18 0)
+				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -397,7 +404,10 @@
 				)
 				(effects
 					(font
+						(face "Satoshi Black")
 						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
 						(color 38 48 67 1)
 					)
 					(justify left top)
@@ -479,7 +489,7 @@
 			(table_cell "8588"
 				(exclude_from_sim no)
 				(at 195.58 45.974 0)
-				(size 24.13 2.794)
+				(size 24.765 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -496,7 +506,7 @@
 			)
 			(table_cell "1.73E-5"
 				(exclude_from_sim no)
-				(at 219.71 45.974 0)
+				(at 220.345 45.974 0)
 				(size 12.954 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -514,8 +524,8 @@
 			)
 			(table_cell "0.02"
 				(exclude_from_sim no)
-				(at 232.664 45.974 0)
-				(size 12.954 2.794)
+				(at 233.299 45.974 0)
+				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -541,7 +551,10 @@
 				)
 				(effects
 					(font
+						(face "Satoshi Black")
 						(size 1.27 1.27)
+						(thickness 0.254)
+						(bold yes)
 						(color 38 48 67 1)
 					)
 					(justify left top)
@@ -623,7 +636,7 @@
 			(table_cell "6752"
 				(exclude_from_sim no)
 				(at 195.58 48.768 0)
-				(size 24.13 2.794)
+				(size 24.765 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -640,7 +653,7 @@
 			)
 			(table_cell "1.89E-3"
 				(exclude_from_sim no)
-				(at 219.71 48.768 0)
+				(at 220.345 48.768 0)
 				(size 12.954 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -658,8 +671,8 @@
 			)
 			(table_cell "0.04"
 				(exclude_from_sim no)
-				(at 232.664 48.768 0)
-				(size 12.954 2.794)
+				(at 233.299 48.768 0)
+				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -685,6 +698,7 @@
 				)
 				(effects
 					(font
+						(face "Satoshi Black")
 						(size 1.27 1.27)
 						(color 38 48 67 1)
 					)
@@ -767,7 +781,7 @@
 			(table_cell "4390"
 				(exclude_from_sim no)
 				(at 195.58 51.562 0)
-				(size 24.13 2.794)
+				(size 24.765 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -784,7 +798,7 @@
 			)
 			(table_cell "0.0267"
 				(exclude_from_sim no)
-				(at 219.71 51.562 0)
+				(at 220.345 51.562 0)
 				(size 12.954 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -802,8 +816,8 @@
 			)
 			(table_cell "0.05"
 				(exclude_from_sim no)
-				(at 232.664 51.562 0)
-				(size 12.954 2.794)
+				(at 233.299 51.562 0)
+				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -828,6 +842,7 @@
 			(stroke
 				(width 0)
 				(type solid)
+				(color 255 114 0 1)
 			)
 		)
 		(separators
@@ -836,6 +851,7 @@
 			(stroke
 				(width 0)
 				(type solid)
+				(color 255 114 0 1)
 			)
 		)
 		(column_widths 22.606 22.606 22.606 22.606)

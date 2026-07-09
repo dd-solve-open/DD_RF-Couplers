@@ -860,8 +860,8 @@
 		)
 	)
 	(rectangle
-		(start 34.29 130.556)
-		(end 66.294 156.972)
+		(start 34.29 166.37)
+		(end 66.294 191.262)
 		(stroke
 			(width 0)
 			(type default)
@@ -872,6 +872,34 @@
 			(color 255 255 255 1)
 		)
 		(uuid "cd47e001-c7c4-45f1-ac58-3ce869ac9669")
+	)
+	(rectangle
+		(start 68.58 166.37)
+		(end 100.584 191.262)
+		(stroke
+			(width 0)
+			(type default)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "d02566e5-a722-48d0-a91f-6cf7de7ff997")
+	)
+	(rectangle
+		(start 102.87 166.37)
+		(end 134.874 191.262)
+		(stroke
+			(width 0)
+			(type default)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "ede6d8a5-01fa-4b61-9df8-343eeb36951d")
 	)
 	(text "${SHEETNAME} - ${BOARD}- ${VERSION} - REV. ${REVISION} - page ${#}/${##}"
 		(exclude_from_sim no)
@@ -884,10 +912,56 @@
 		)
 		(uuid "9fcd718f-0379-487c-9431-fe1776cfcb9d")
 	)
-	(text_box "Layers Labelling"
+	(text_box "Layers Lange 10 dB"
 		(exclude_from_sim no)
-		(at 34.29 128.016 0)
-		(size 32.004 2.54)
+		(at 68.58 162.306 0)
+		(size 32.004 4.1284)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 38 48 35 1)
+		)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "05a1b1bc-a5ca-4d6e-986a-2b47d658a57e")
+	)
+	(text_box "Layers Diff Pair 10 dB"
+		(exclude_from_sim no)
+		(at 102.87 162.306 0)
+		(size 32.004 4.1284)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 38 48 35 1)
+		)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "2dd14000-5694-453e-a93b-b8e46f37678f")
+	)
+	(text_box "Layers Lange 6 dB"
+		(exclude_from_sim no)
+		(at 34.29 162.306 0)
+		(size 32.004 4.1284)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -935,7 +1009,7 @@
 		(cells
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 34.29 69.85 0)
+				(at 33.02 25.4 0)
 				(size 32.004 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -953,7 +1027,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 66.294 69.85 0)
+				(at 65.024 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -971,7 +1045,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 86.106 69.85 0)
+				(at 84.836 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -989,7 +1063,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 105.918 69.85 0)
+				(at 104.648 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1007,7 +1081,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 125.73 69.85 0)
+				(at 124.46 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1025,7 +1099,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 145.542 69.85 0)
+				(at 144.272 25.4 0)
 				(size 24.892 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1043,7 +1117,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 170.434 69.85 0)
+				(at 169.164 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1061,7 +1135,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 190.246 69.85 0)
+				(at 188.976 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1079,7 +1153,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 210.058 69.85 0)
+				(at 208.788 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1097,7 +1171,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 229.87 69.85 0)
+				(at 228.6 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1115,7 +1189,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 249.682 69.85 0)
+				(at 248.412 25.4 0)
 				(size 19.812 27.178)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1133,7 +1207,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 34.29 97.028 0)
+				(at 33.02 52.578 0)
 				(size 32.004 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1151,7 +1225,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 66.294 97.028 0)
+				(at 65.024 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1169,7 +1243,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 86.106 97.028 0)
+				(at 84.836 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1187,7 +1261,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 105.918 97.028 0)
+				(at 104.648 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1205,7 +1279,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 125.73 97.028 0)
+				(at 124.46 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1223,7 +1297,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 145.542 97.028 0)
+				(at 144.272 52.578 0)
 				(size 24.892 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1241,7 +1315,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 170.434 97.028 0)
+				(at 169.164 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1259,7 +1333,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 190.246 97.028 0)
+				(at 188.976 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1277,7 +1351,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 210.058 97.028 0)
+				(at 208.788 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1295,7 +1369,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 229.87 97.028 0)
+				(at 228.6 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1313,7 +1387,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 249.682 97.028 0)
+				(at 248.412 52.578 0)
 				(size 19.812 25.654)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1333,7 +1407,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 45.72 153.67 0)
+		(at 45.72 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1343,7 +1417,7 @@
 		(dnp no)
 		(uuid "0b8c3d6a-1ef0-4b7e-9d9a-471f143957a5")
 		(property "Reference" "txt6"
-			(at 45.466 152.146 0)
+			(at 45.466 186.436 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1354,7 +1428,7 @@
 			)
 		)
 		(property "Value" "L4"
-			(at 48.26 152.3999 0)
+			(at 48.26 186.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1365,7 +1439,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 45.72 153.67 0)
+			(at 45.72 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1376,7 +1450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 153.67 0)
+			(at 45.72 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1387,7 +1461,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 45.72 153.67 0)
+			(at 45.72 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1398,7 +1472,7 @@
 			)
 		)
 		(property "Layer" "Bottom"
-			(at 50.292 154.432 0)
+			(at 50.292 188.722 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1409,7 +1483,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 45.72 153.67 0)
+			(at 45.72 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1420,7 +1494,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 45.72 153.67 0)
+			(at 45.72 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1431,7 +1505,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 45.72 153.67 0)
+			(at 45.72 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1452,7 +1526,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 91.44 118.11 0)
+		(at 90.17 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1462,7 +1536,7 @@
 		(dnp no)
 		(uuid "1d1e29da-17e6-47ae-b1b2-79cb340b9824")
 		(property "Reference" "txt14"
-			(at 91.186 116.586 0)
+			(at 89.916 72.136 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1473,7 +1547,7 @@
 			)
 		)
 		(property "Value" "2025-12-05"
-			(at 93.218 118.11 0)
+			(at 91.948 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1484,7 +1558,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 91.44 118.11 0)
+			(at 90.17 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1495,7 +1569,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 118.11 0)
+			(at 90.17 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1506,7 +1580,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 91.44 118.11 0)
+			(at 90.17 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1517,7 +1591,7 @@
 			)
 		)
 		(property "Layer" "Bottom"
-			(at 91.44 116.332 0)
+			(at 90.17 71.882 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1528,7 +1602,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 91.44 118.11 0)
+			(at 90.17 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1539,7 +1613,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 91.44 118.11 0)
+			(at 90.17 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1550,7 +1624,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 91.44 118.11 0)
+			(at 90.17 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1571,7 +1645,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:Generic_Logo")
-		(at 173.99 109.22 0)
+		(at 172.72 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1582,7 +1656,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a925470-a4bd-4968-905e-de2d88680795")
 		(property "Reference" "Logo2"
-			(at 176.643 106.6156 0)
+			(at 175.373 62.1656 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1593,7 +1667,7 @@
 			)
 		)
 		(property "Value" "-"
-			(at 176.643 109.22 0)
+			(at 175.373 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1604,7 +1678,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 109.22 0)
+			(at 172.72 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1615,7 +1689,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 109.22 0)
+			(at 172.72 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1626,7 +1700,7 @@
 			)
 		)
 		(property "Description" "Generic company or project logo"
-			(at 173.99 109.22 0)
+			(at 172.72 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1637,7 +1711,7 @@
 			)
 		)
 		(property "Layer" "Bottom"
-			(at 176.643 111.8244 0)
+			(at 175.373 67.3744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1649,7 +1723,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 173.99 109.22 0)
+			(at 172.72 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1670,7 +1744,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 69.85 83.82 0)
+		(at 114.3 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1678,9 +1752,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "407dbe6c-996b-443d-a3e2-12d4661a4554")
-		(property "Reference" "txt7"
-			(at 69.596 82.296 0)
+		(fields_autoplaced yes)
+		(uuid "39d39574-52bf-4d6d-8e44-706eabca10b9")
+		(property "Reference" "txt19"
+			(at 114.046 168.656 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1690,8 +1765,8 @@
 				)
 			)
 		)
-		(property "Value" "${WEB}"
-			(at 71.628 83.82 0)
+		(property "Value" "L1"
+			(at 116.84 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1702,7 +1777,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 69.85 83.82 0)
+			(at 114.3 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1713,7 +1788,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 83.82 0)
+			(at 114.3 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1724,7 +1799,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 69.85 83.82 0)
+			(at 114.3 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1735,7 +1810,7 @@
 			)
 		)
 		(property "Layer" "Top"
-			(at 69.85 82.042 0)
+			(at 116.84 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1743,10 +1818,11 @@
 					(size 1.27 1.27)
 					(color 255 114 0 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Link" ""
-			(at 69.85 83.82 0)
+			(at 114.3 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1757,7 +1833,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 69.85 83.82 0)
+			(at 114.3 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1768,7 +1844,126 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 69.85 83.82 0)
+			(at 114.3 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 68.58 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "407dbe6c-996b-443d-a3e2-12d4661a4554")
+		(property "Reference" "txt7"
+			(at 68.326 37.846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "${WEB}"
+			(at 70.358 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 68.58 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 68.58 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "Top"
+			(at 68.58 37.592 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 68.58 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 68.58 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 68.58 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1789,7 +1984,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 69.85 111.76 0)
+		(at 68.58 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1799,7 +1994,7 @@
 		(dnp no)
 		(uuid "5c94bc7a-c3d6-4667-b6d6-ad0a83bc95db")
 		(property "Reference" "txt8"
-			(at 69.596 110.236 0)
+			(at 68.326 65.786 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1810,7 +2005,7 @@
 			)
 		)
 		(property "Value" "dd-solve.com"
-			(at 71.628 111.76 0)
+			(at 70.358 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1821,7 +2016,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 69.85 111.76 0)
+			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1832,7 +2027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 111.76 0)
+			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1843,7 +2038,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 69.85 111.76 0)
+			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1854,7 +2049,7 @@
 			)
 		)
 		(property "Layer" "Bottom"
-			(at 69.85 109.982 0)
+			(at 68.58 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1865,7 +2060,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 69.85 111.76 0)
+			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1876,7 +2071,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 69.85 111.76 0)
+			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1887,7 +2082,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 69.85 111.76 0)
+			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1908,7 +2103,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 111.76 111.76 0)
+		(at 110.49 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1918,7 +2113,7 @@
 		(dnp no)
 		(uuid "68f1a5f3-7d13-427e-b837-b452a8ae602b")
 		(property "Reference" "e1"
-			(at 111.506 110.236 0)
+			(at 110.236 65.786 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1929,7 +2124,7 @@
 			)
 		)
 		(property "Value" "${BOARD}"
-			(at 113.538 111.76 0)
+			(at 112.268 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1940,7 +2135,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 111.76 111.76 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1951,7 +2146,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 111.76 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1962,7 +2157,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 111.76 111.76 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1973,7 +2168,7 @@
 			)
 		)
 		(property "Layer" "Bottom"
-			(at 111.76 109.982 0)
+			(at 110.49 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1984,7 +2179,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 111.76 111.76 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1995,7 +2190,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 111.76 111.76 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2006,7 +2201,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 111.76 111.76 0)
+			(at 110.49 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2027,7 +2222,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 129.54 111.76 0)
+		(at 80.01 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2035,9 +2230,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7381aab1-23b0-4586-8c45-f61b7fd5343a")
-		(property "Reference" "txt16"
-			(at 129.286 110.236 0)
+		(fields_autoplaced yes)
+		(uuid "701e95a6-162f-48e5-ba89-16d520bef322")
+		(property "Reference" "txt4"
+			(at 79.756 168.656 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2047,8 +2243,8 @@
 				)
 			)
 		)
-		(property "Value" "JLCJLCJLCJLC"
-			(at 131.318 111.76 0)
+		(property "Value" "L1"
+			(at 82.55 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2059,7 +2255,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 129.54 111.76 0)
+			(at 80.01 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2070,7 +2266,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 111.76 0)
+			(at 80.01 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2081,7 +2277,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 129.54 111.76 0)
+			(at 80.01 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2091,8 +2287,8 @@
 				)
 			)
 		)
-		(property "Layer" "Bottom"
-			(at 129.54 109.982 0)
+		(property "Layer" "Top"
+			(at 82.55 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2100,10 +2296,12 @@
 					(size 1.27 1.27)
 					(color 255 114 0 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Link" ""
-			(at 129.54 111.76 0)
+			(at 80.01 170.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2113,7 +2311,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 129.54 111.76 0)
+			(at 80.01 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2124,7 +2322,245 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 129.54 111.76 0)
+			(at 80.01 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 114.3 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70715088-380f-4aa6-958c-9aea04b440df")
+		(property "Reference" "txt20"
+			(at 114.046 173.736 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L2"
+			(at 116.84 173.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 114.3 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 114.3 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "L2"
+			(at 116.84 176.3404 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 114.3 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 114.3 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 114.3 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 128.27 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7381aab1-23b0-4586-8c45-f61b7fd5343a")
+		(property "Reference" "txt16"
+			(at 128.016 65.786 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "JLCJLCJLCJLC"
+			(at 130.048 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 128.27 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 128.27 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "Bottom"
+			(at 128.27 65.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 128.27 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 128.27 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 128.27 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2144,8 +2580,8 @@
 		)
 	)
 	(symbol
-		(lib_id "D+D Solve Labs Logo:D+D_Solve_Labs_Logo_Cu")
-		(at 46.99 110.49 0)
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 80.01 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2153,9 +2589,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "82e8edf8-d5fa-4039-bb7c-e8eaf9948d9f")
-		(property "Reference" "Graphics2"
-			(at 57.404 110.49 0)
+		(uuid "744f6b95-9726-4cb7-8d0b-8135cac1aac0")
+		(property "Reference" "txt17"
+			(at 79.756 180.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L3"
+			(at 82.55 180.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2165,19 +2612,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D+D Solve Labs"
-			(at 41.148 99.822 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "DD_Solve_Labs_Logo:DD_Solve_Labs_Logo_Cu"
-			(at 46.99 99.568 0)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 80.01 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2188,7 +2624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 110.49 0)
+			(at 80.01 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2198,8 +2634,8 @@
 				)
 			)
 		)
-		(property "Description" "D+D Solve Labs Logo on copper layer"
-			(at 46.736 114.554 0)
+		(property "Description" "Text label controlled by parametric value"
+			(at 80.01 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2209,8 +2645,8 @@
 				)
 			)
 		)
-		(property "Layer" "Top-Bot-Cu"
-			(at 46.99 121.158 0)
+		(property "Layer" "L3"
+			(at 82.55 182.6904 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2218,10 +2654,11 @@
 					(size 1.27 1.27)
 					(color 255 114 0 1)
 				)
+				(justify left)
 			)
 		)
 		(property "Link" ""
-			(at 46.99 110.49 0)
+			(at 80.01 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2232,7 +2669,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 46.99 110.49 0)
+			(at 80.01 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2243,7 +2680,126 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 46.99 110.49 0)
+			(at 80.01 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Logo:D+D_Solve_Labs_Logo_Cu")
+		(at 45.72 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82e8edf8-d5fa-4039-bb7c-e8eaf9948d9f")
+		(property "Reference" "Graphics2"
+			(at 56.134 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D+D Solve Labs"
+			(at 39.878 55.372 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Logo:DD_Solve_Labs_Logo_Cu_60pc"
+			(at 45.72 55.118 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "D+D Solve Labs Logo on copper layer"
+			(at 45.466 70.104 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "Top-Bot-Cu"
+			(at 45.72 76.708 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 45.72 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 45.72 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 45.72 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2264,7 +2820,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 110.49 83.82 0)
+		(at 109.22 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2274,7 +2830,7 @@
 		(dnp no)
 		(uuid "846de1b9-d8f4-4fec-88c5-50ff8da1227d")
 		(property "Reference" "txt15"
-			(at 110.236 82.296 0)
+			(at 108.966 37.846 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2285,7 +2841,7 @@
 			)
 		)
 		(property "Value" "${BOARD}"
-			(at 112.268 83.82 0)
+			(at 110.998 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2296,7 +2852,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 110.49 83.82 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2307,7 +2863,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 83.82 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2318,7 +2874,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 110.49 83.82 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2329,7 +2885,7 @@
 			)
 		)
 		(property "Layer" "Top"
-			(at 110.49 82.042 0)
+			(at 109.22 37.592 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2340,7 +2896,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 110.49 83.82 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2351,7 +2907,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 110.49 83.82 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2362,7 +2918,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 110.49 83.82 0)
+			(at 109.22 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2383,7 +2939,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:QR-Code")
-		(at 149.86 110.49 0)
+		(at 148.59 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2393,7 +2949,7 @@
 		(dnp no)
 		(uuid "9e2628ce-3674-448e-b9d4-5dbee73d6d12")
 		(property "Reference" "Graphics4"
-			(at 150.114 106.426 0)
+			(at 148.844 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2404,7 +2960,7 @@
 			)
 		)
 		(property "Value" "Github Project Link"
-			(at 153.416 107.95 0)
+			(at 152.146 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2415,7 +2971,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.242 111.76 0)
+			(at 156.972 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2426,7 +2982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.242 111.76 0)
+			(at 156.972 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2437,7 +2993,7 @@
 			)
 		)
 		(property "Description" "QR-Code for links & info"
-			(at 149.86 114.554 0)
+			(at 148.59 70.104 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2448,7 +3004,7 @@
 			)
 		)
 		(property "Layer" "Bottom"
-			(at 156.21 110.49 0)
+			(at 154.94 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2459,7 +3015,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 149.86 110.49 0)
+			(at 148.59 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2469,7 +3025,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 149.86 110.49 0)
+			(at 148.59 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2480,7 +3036,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 149.86 110.49 0)
+			(at 148.59 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2501,7 +3057,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 91.44 104.14 0)
+		(at 90.17 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2511,7 +3067,7 @@
 		(dnp no)
 		(uuid "a72a9276-7c62-4549-936b-ab5063deaa9f")
 		(property "Reference" "txt12"
-			(at 91.186 102.616 0)
+			(at 89.916 58.166 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2522,7 +3078,7 @@
 			)
 		)
 		(property "Value" "${PROJECT}"
-			(at 93.218 104.14 0)
+			(at 91.948 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2533,7 +3089,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 91.44 104.14 0)
+			(at 90.17 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2544,7 +3100,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 104.14 0)
+			(at 90.17 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2555,7 +3111,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 91.44 104.14 0)
+			(at 90.17 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2566,7 +3122,7 @@
 			)
 		)
 		(property "Layer" "Bottom"
-			(at 91.44 102.362 0)
+			(at 90.17 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2577,7 +3133,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 91.44 104.14 0)
+			(at 90.17 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +3144,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 91.44 104.14 0)
+			(at 90.17 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2599,7 +3155,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 91.44 104.14 0)
+			(at 90.17 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2620,7 +3176,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 45.72 147.32 0)
+		(at 80.01 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2628,10 +3184,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "abae438c-b741-497f-bf9c-eee801efc298")
-		(property "Reference" "txt3"
-			(at 45.466 145.796 0)
+		(uuid "a7661c48-23e6-4843-952a-1a31fa5c7d93")
+		(property "Reference" "txt5"
+			(at 79.756 173.736 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2641,8 +3196,8 @@
 				)
 			)
 		)
-		(property "Value" "L3"
-			(at 47.6466 146.0178 0)
+		(property "Value" "L2"
+			(at 82.55 173.736 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2653,7 +3208,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 45.72 147.32 0)
+			(at 80.01 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2664,7 +3219,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 147.32 0)
+			(at 80.01 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2675,7 +3230,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 45.72 147.32 0)
+			(at 80.01 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2685,8 +3240,8 @@
 				)
 			)
 		)
-		(property "Layer" "L3"
-			(at 47.6466 148.6222 0)
+		(property "Layer" "L2"
+			(at 82.55 176.3404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2698,7 +3253,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 45.72 147.32 0)
+			(at 80.01 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2709,7 +3264,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 45.72 147.32 0)
+			(at 80.01 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2720,7 +3275,127 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 45.72 147.32 0)
+			(at 80.01 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 45.72 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "abae438c-b741-497f-bf9c-eee801efc298")
+		(property "Reference" "txt3"
+			(at 45.466 180.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L3"
+			(at 48.26 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 45.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 45.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "L3"
+			(at 48.26 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 45.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 45.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 45.72 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2741,7 +3416,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Logo:D+D_Solve_Labs_Logo_Cu")
-		(at 46.99 83.82 0)
+		(at 45.72 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2751,7 +3426,7 @@
 		(dnp no)
 		(uuid "af702859-1f02-44eb-ac77-84d8ae85f2d9")
 		(property "Reference" "Graphics1"
-			(at 57.15 83.82 0)
+			(at 55.88 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2762,7 +3437,7 @@
 			)
 		)
 		(property "Value" "D+D Solve Labs"
-			(at 40.64 73.152 0)
+			(at 39.37 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2772,8 +3447,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DD_Solve_Labs_Logo:DD_Solve_Labs_Logo_Cu"
-			(at 46.99 72.898 0)
+		(property "Footprint" "DD_Solve_Labs_Logo:DD_Solve_Labs_Logo_Cu_60pc"
+			(at 45.72 28.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2784,7 +3459,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 83.82 0)
+			(at 45.72 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2795,7 +3470,7 @@
 			)
 		)
 		(property "Description" "D+D Solve Labs Logo on copper layer"
-			(at 46.736 87.884 0)
+			(at 45.466 43.434 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2806,7 +3481,7 @@
 			)
 		)
 		(property "Layer" "Top-Bot-Cu"
-			(at 46.99 94.488 0)
+			(at 45.72 50.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2817,7 +3492,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 46.99 83.82 0)
+			(at 45.72 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2827,7 +3502,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 46.99 83.82 0)
+			(at 45.72 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2838,7 +3513,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 46.99 83.82 0)
+			(at 45.72 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2858,8 +3533,8 @@
 		)
 	)
 	(symbol
-		(lib_id "D+D Solve Labs Labels:QR-Code")
-		(at 149.86 83.82 0)
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 114.3 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2867,9 +3542,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bd5bf0e7-2c98-4f0d-a439-9d0ceff54d02")
-		(property "Reference" "Graphics3"
-			(at 150.114 79.756 0)
+		(uuid "afb39eb7-294c-4a9c-9adb-c99d6dbb69c1")
+		(property "Reference" "txt22"
+			(at 114.046 186.436 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2879,8 +3554,8 @@
 				)
 			)
 		)
-		(property "Value" "Github Project Link"
-			(at 153.416 81.788 0)
+		(property "Value" "L4"
+			(at 116.84 186.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2890,8 +3565,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 158.242 85.09 0)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 114.3 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2902,7 +3577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.242 85.09 0)
+			(at 114.3 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2912,8 +3587,8 @@
 				)
 			)
 		)
-		(property "Description" "QR-Code for links & info"
-			(at 149.86 87.884 0)
+		(property "Description" "Text label controlled by parametric value"
+			(at 114.3 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2923,8 +3598,8 @@
 				)
 			)
 		)
-		(property "Layer" "Top"
-			(at 154.686 83.82 0)
+		(property "Layer" "Bottom"
+			(at 118.872 188.722 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2935,7 +3610,8 @@
 			)
 		)
 		(property "Link" ""
-			(at 149.86 83.82 0)
+			(at 114.3 187.96 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2945,7 +3621,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 149.86 83.82 0)
+			(at 114.3 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2956,7 +3632,364 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 149.86 83.82 0)
+			(at 114.3 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 80.01 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1377c90-84fe-462a-a45e-b0cb25599ea9")
+		(property "Reference" "txt18"
+			(at 79.756 186.436 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L4"
+			(at 82.55 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 80.01 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 80.01 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "Bottom"
+			(at 84.582 188.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 80.01 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 80.01 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 80.01 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 114.3 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7b27f84-5e8f-4954-b5fb-c6531d81b3e7")
+		(property "Reference" "txt21"
+			(at 114.046 180.086 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L3"
+			(at 116.84 180.086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 114.3 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 114.3 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "L3"
+			(at 116.84 182.6904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 114.3 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 114.3 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 114.3 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:QR-Code")
+		(at 148.59 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd5bf0e7-2c98-4f0d-a439-9d0ceff54d02")
+		(property "Reference" "Graphics3"
+			(at 148.844 35.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Github Project Link"
+			(at 152.146 37.338 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.972 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.972 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "QR-Code for links & info"
+			(at 148.59 43.434 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "Top"
+			(at 153.416 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 148.59 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 148.59 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 148.59 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2977,7 +4010,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 90.17 92.71 0)
+		(at 88.9 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2987,7 +4020,7 @@
 		(dnp no)
 		(uuid "c06fcac8-df6d-4b35-b73b-e6bb3d5a8066")
 		(property "Reference" "txt11"
-			(at 89.916 91.186 0)
+			(at 88.646 46.736 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2998,7 +4031,7 @@
 			)
 		)
 		(property "Value" "2025-12-05"
-			(at 91.948 92.71 0)
+			(at 90.678 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3009,7 +4042,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 90.17 92.71 0)
+			(at 88.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3020,7 +4053,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 92.71 0)
+			(at 88.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3031,7 +4064,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 90.17 92.71 0)
+			(at 88.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3042,7 +4075,7 @@
 			)
 		)
 		(property "Layer" "Top"
-			(at 90.17 90.932 0)
+			(at 88.9 46.482 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3053,7 +4086,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 90.17 92.71 0)
+			(at 88.9 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3063,7 +4096,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 90.17 92.71 0)
+			(at 88.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3074,7 +4107,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 90.17 92.71 0)
+			(at 88.9 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3095,7 +4128,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 45.72 135.89 0)
+		(at 45.72 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3106,7 +4139,7 @@
 		(fields_autoplaced yes)
 		(uuid "d5694adb-db39-4dea-b89e-7ec820482dd4")
 		(property "Reference" "txt1"
-			(at 45.466 134.366 0)
+			(at 45.466 168.656 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +4150,7 @@
 			)
 		)
 		(property "Value" "L1"
-			(at 48.26 134.62 0)
+			(at 48.26 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3128,7 +4161,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 45.72 135.89 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3139,7 +4172,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 135.89 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3150,7 +4183,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 45.72 135.89 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3161,7 +4194,7 @@
 			)
 		)
 		(property "Layer" "Top"
-			(at 48.26 137.16 0)
+			(at 48.26 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3173,7 +4206,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 45.72 135.89 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3184,7 +4217,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 45.72 135.89 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3195,7 +4228,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 45.72 135.89 0)
+			(at 45.72 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3216,7 +4249,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:Generic_Logo")
-		(at 173.99 83.82 0)
+		(at 172.72 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3227,7 +4260,7 @@
 		(fields_autoplaced yes)
 		(uuid "d66b9d1c-110b-45b6-905a-5cda152e54da")
 		(property "Reference" "Logo1"
-			(at 177.8 81.28 0)
+			(at 176.53 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3238,7 +4271,7 @@
 			)
 		)
 		(property "Value" "-"
-			(at 177.8 83.82 0)
+			(at 176.53 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3249,7 +4282,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 83.82 0)
+			(at 172.72 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3260,7 +4293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 83.82 0)
+			(at 172.72 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3271,7 +4304,7 @@
 			)
 		)
 		(property "Description" "Generic company or project logo"
-			(at 173.99 83.82 0)
+			(at 172.72 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3282,7 +4315,7 @@
 			)
 		)
 		(property "Layer" "Top"
-			(at 177.8 86.36 0)
+			(at 176.53 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3294,7 +4327,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 173.99 83.82 0)
+			(at 172.72 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3315,7 +4348,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 90.17 77.47 0)
+		(at 88.9 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3325,7 +4358,7 @@
 		(dnp no)
 		(uuid "dcdcea11-0da4-45cd-9ce0-ffb94c8e84a8")
 		(property "Reference" "txt9"
-			(at 89.916 75.946 0)
+			(at 88.646 31.496 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3336,7 +4369,7 @@
 			)
 		)
 		(property "Value" "${PROJECT}"
-			(at 91.948 77.47 0)
+			(at 90.678 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3347,7 +4380,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 90.17 77.47 0)
+			(at 88.9 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3358,7 +4391,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 77.47 0)
+			(at 88.9 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3369,7 +4402,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 90.17 77.47 0)
+			(at 88.9 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3380,7 +4413,7 @@
 			)
 		)
 		(property "Layer" "Top"
-			(at 90.17 75.692 0)
+			(at 88.9 31.242 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3391,7 +4424,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 90.17 77.47 0)
+			(at 88.9 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3402,7 +4435,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 90.17 77.47 0)
+			(at 88.9 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3413,7 +4446,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 90.17 77.47 0)
+			(at 88.9 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3434,7 +4467,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 90.17 85.09 0)
+		(at 88.9 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3444,7 +4477,7 @@
 		(dnp no)
 		(uuid "eda4276b-65ba-4249-9107-b5e7ee7e11df")
 		(property "Reference" "txt10"
-			(at 89.916 83.566 0)
+			(at 88.646 39.116 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3455,7 +4488,7 @@
 			)
 		)
 		(property "Value" "REV A"
-			(at 91.948 85.09 0)
+			(at 90.678 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3466,7 +4499,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 90.17 85.09 0)
+			(at 88.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3477,7 +4510,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 85.09 0)
+			(at 88.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3488,7 +4521,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 90.17 85.09 0)
+			(at 88.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3499,7 +4532,7 @@
 			)
 		)
 		(property "Layer" "Top"
-			(at 90.17 83.312 0)
+			(at 88.9 38.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3510,7 +4543,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 90.17 85.09 0)
+			(at 88.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3521,7 +4554,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 90.17 85.09 0)
+			(at 88.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3532,7 +4565,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 90.17 85.09 0)
+			(at 88.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3553,7 +4586,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 45.72 140.97 0)
+		(at 45.72 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3561,10 +4594,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fda606e9-7429-4934-8158-b2cd2d22b58a")
 		(property "Reference" "txt2"
-			(at 45.466 139.446 0)
+			(at 45.466 173.736 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3575,7 +4607,7 @@
 			)
 		)
 		(property "Value" "L2"
-			(at 47.6466 139.6678 0)
+			(at 48.26 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3586,7 +4618,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 45.72 140.97 0)
+			(at 45.72 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3597,7 +4629,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 140.97 0)
+			(at 45.72 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3608,7 +4640,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 45.72 140.97 0)
+			(at 45.72 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3619,7 +4651,7 @@
 			)
 		)
 		(property "Layer" "L2"
-			(at 47.6466 142.2722 0)
+			(at 48.26 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3631,7 +4663,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 45.72 140.97 0)
+			(at 45.72 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3642,7 +4674,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 45.72 140.97 0)
+			(at 45.72 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3653,7 +4685,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 45.72 140.97 0)
+			(at 45.72 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3674,7 +4706,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:controlled_text")
-		(at 91.44 111.76 0)
+		(at 90.17 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3684,7 +4716,7 @@
 		(dnp no)
 		(uuid "ffc0c8c7-9fe0-4965-bd4e-d2b384042f37")
 		(property "Reference" "txt13"
-			(at 91.186 110.236 0)
+			(at 89.916 65.786 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3695,7 +4727,7 @@
 			)
 		)
 		(property "Value" "REV A"
-			(at 93.218 111.76 0)
+			(at 91.948 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3706,7 +4738,7 @@
 			)
 		)
 		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
-			(at 91.44 111.76 0)
+			(at 90.17 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3717,7 +4749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 111.76 0)
+			(at 90.17 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3728,7 +4760,7 @@
 			)
 		)
 		(property "Description" "Text label controlled by parametric value"
-			(at 91.44 111.76 0)
+			(at 90.17 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3739,7 +4771,7 @@
 			)
 		)
 		(property "Layer" "Bottom"
-			(at 91.44 109.982 0)
+			(at 90.17 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3750,7 +4782,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 91.44 111.76 0)
+			(at 90.17 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3761,7 +4793,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 91.44 111.76 0)
+			(at 90.17 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3772,7 +4804,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 91.44 111.76 0)
+			(at 90.17 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

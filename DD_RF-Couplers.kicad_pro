@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.0
         }
       },
       "diff_pair_dimensions": [
@@ -195,6 +195,7 @@
       ],
       "track_widths": [
         0.0,
+        0.4,
         2.37
       ],
       "tuning_pattern_settings": {
@@ -227,6 +228,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
         }
       ],
       "zones_allow_external_fillets": false
@@ -238,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "${REVISION}"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -670,10 +675,6 @@
       {
         "netclass": "Z-CTRL",
         "pattern": "/Couplers scheme/D4"
-      },
-      {
-        "netclass": "Z-CTRL",
-        "pattern": "/Couplers scheme/CAL"
       }
     ]
   },
@@ -685,7 +686,7 @@
       "specctra_dsn": "",
       "vrml": ""
     },
-    "page_layout_descr_file": "kicad-embed://DD_Solve_Labs_PCB.kicad_wks"
+    "page_layout_descr_file": ""
   },
   "schematic": {
     "annotate_start_num": 0,
@@ -941,7 +942,7 @@
         "uuid": "c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b"
       }
     ],
-    "used_designators": "#PWR26-28,R13,J13,#FLG1",
+    "used_designators": "H5-12,txt4-5,txt17-22,#PWR34-35,FID4-9",
     "variants": []
   },
   "sheets": [
@@ -979,7 +980,7 @@
     ]
   ],
   "text_variables": {
-    "BOARD": "DD_RF-Couplers",
+    "BOARD": "Couplers",
     "CHECK_DATE": "YYYY-MM-DD",
     "COMPANY": "D+D Solve Labs GmbH",
     "CU_CUT": "0.03",
