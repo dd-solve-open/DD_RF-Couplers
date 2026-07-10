@@ -942,7 +942,7 @@
         "uuid": "c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b"
       }
     ],
-    "used_designators": "H5-12,txt4-5,txt17-22,#PWR34-35,FID4-9",
+    "used_designators": "txt9,txt12,txt23-33,Graphics5-6",
     "variants": []
   },
   "sheets": [
@@ -980,7 +980,11 @@
     ]
   ],
   "text_variables": {
-    "BOARD": "Couplers",
+    "BOARD": "RF-Couplers",
+    "BOARD1": "Lange 6dB",
+    "BOARD2": "Lange 10dB",
+    "BOARD3": "DiffP 10dB",
+    "BOARD4": "Calibration",
     "CHECK_DATE": "YYYY-MM-DD",
     "COMPANY": "D+D Solve Labs GmbH",
     "CU_CUT": "0.03",
