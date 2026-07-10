@@ -860,6 +860,20 @@
 		)
 	)
 	(rectangle
+		(start 107.95 168.91)
+		(end 139.954 193.802)
+		(stroke
+			(width 0)
+			(type default)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "4e1dc3a8-0c59-48e5-9eb3-af4661da158f")
+	)
+	(rectangle
 		(start 12.7 168.91)
 		(end 44.704 193.802)
 		(stroke
@@ -980,6 +994,29 @@
 			)
 		)
 		(uuid "314bbf2e-5852-49b5-b2c7-5c1e236bc334")
+	)
+	(text_box "Layers Calibration"
+		(exclude_from_sim no)
+		(at 107.95 164.846 0)
+		(size 32.004 4.1284)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 38 48 35 1)
+		)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "69ef6e0c-cf30-4912-ad1e-bfb765a43dfb")
 	)
 	(table
 		(column_count 8)
@@ -2153,6 +2190,127 @@
 			(project "DD_RF-Couplers"
 				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
 					(reference "Graphics6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 119.38 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "36c2b83f-e017-498b-a7df-e471cc2cd5f9")
+		(property "Reference" "txt31"
+			(at 119.126 171.196 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L1"
+			(at 121.92 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "Top"
+			(at 121.92 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 119.38 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt31")
 					(unit 1)
 				)
 			)
@@ -3823,6 +3981,245 @@
 			(project "DD_RF-Couplers"
 				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
 					(reference "txt28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 119.38 177.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9be60117-ac1d-45ad-8ba0-9d935ee738f0")
+		(property "Reference" "txt34"
+			(at 119.126 176.276 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L2"
+			(at 121.92 176.276 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 119.38 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 119.38 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "L2"
+			(at 121.92 178.8804 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 119.38 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 119.38 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 119.38 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 119.38 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9db871a8-5ce2-45ae-a519-283fe1a2e2c1")
+		(property "Reference" "txt36"
+			(at 119.126 188.976 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L4"
+			(at 121.92 189.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 119.38 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 119.38 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "Bottom"
+			(at 123.952 191.262 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 119.38 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 119.38 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 119.38 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt36")
 					(unit 1)
 				)
 			)
@@ -6063,6 +6460,126 @@
 			(project "DD_RF-Couplers"
 				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
 					(reference "txt25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "D+D Solve Labs Labels:controlled_text")
+		(at 119.38 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f950bac9-b099-4ddc-bea2-0d15a6ac6485")
+		(property "Reference" "txt35"
+			(at 119.126 182.626 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L3"
+			(at 121.92 182.626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DD_Solve_Labs_Labels:controlled_text"
+			(at 119.38 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Text label controlled by parametric value"
+			(at 119.38 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Layer" "L3"
+			(at 121.92 185.2304 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 255 114 0 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 119.38 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 119.38 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 119.38 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/c73b4c67-0030-42f7-b1df-96469d6c1d6a"
+					(reference "txt35")
 					(unit 1)
 				)
 			)

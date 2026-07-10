@@ -5287,7 +5287,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial_Small")
-		(at 252.73 100.33 180)
+		(at 252.73 100.33 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5307,7 +5308,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial_Small"
-			(at 259.842 102.87 0)
+			(at 256.286 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5936,7 +5937,7 @@
 			)
 		)
 		(property "Value" "Conn_Coaxial_Small"
-			(at 239.014 102.87 0)
+			(at 237.49 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

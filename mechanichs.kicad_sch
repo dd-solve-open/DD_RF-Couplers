@@ -350,8 +350,8 @@
 		)
 	)
 	(rectangle
-		(start 125.984 43.688)
-		(end 157.988 70.104)
+		(start 14.224 169.418)
+		(end 46.228 195.834)
 		(stroke
 			(width 0)
 			(type default)
@@ -364,8 +364,8 @@
 		(uuid "2012917d-9ac1-4d04-93ae-bcd11ab8d1cb")
 	)
 	(rectangle
-		(start 125.984 98.298)
-		(end 157.988 124.714)
+		(start 45.974 169.418)
+		(end 77.978 195.834)
 		(stroke
 			(width 0)
 			(type default)
@@ -378,8 +378,22 @@
 		(uuid "23cab531-ab58-44dc-9446-294e27b8387d")
 	)
 	(rectangle
-		(start 125.984 156.718)
-		(end 157.988 183.134)
+		(start 109.474 169.418)
+		(end 141.478 195.834)
+		(stroke
+			(width 0)
+			(type default)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "4342d6a9-badf-49eb-9a46-6532f1281dcb")
+	)
+	(rectangle
+		(start 77.724 169.418)
+		(end 109.728 195.834)
 		(stroke
 			(width 0)
 			(type default)
@@ -404,7 +418,7 @@
 	)
 	(text_box "Diff Pair 10 dB"
 		(exclude_from_sim no)
-		(at 125.984 154.178 0)
+		(at 77.724 166.878 0)
 		(size 32.004 2.54)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -425,9 +439,32 @@
 		)
 		(uuid "a4e03be7-6523-47da-9403-60cdff33f74b")
 	)
+	(text_box "Calibration"
+		(exclude_from_sim no)
+		(at 109.474 166.878 0)
+		(size 32.004 2.54)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 38 48 35 1)
+		)
+		(fill
+			(type color)
+			(color 38 48 35 1)
+		)
+		(effects
+			(font
+				(face "Satoshi Medium")
+				(size 1.27 1.27)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "aca98314-a09b-45b4-852c-4b65068eb428")
+	)
 	(text_box "Fiducials Lange 6 dB"
 		(exclude_from_sim no)
-		(at 125.984 41.148 0)
+		(at 14.224 166.878 0)
 		(size 32.004 2.54)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -450,7 +487,7 @@
 	)
 	(text_box "Fiducials Lange 10 dB"
 		(exclude_from_sim no)
-		(at 125.984 95.758 0)
+		(at 45.974 166.878 0)
 		(size 32.004 2.54)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -472,10 +509,16 @@
 		(uuid "fc214a78-9e82-4d33-8b07-4ddf4720cafa")
 	)
 	(junction
-		(at 38.1 166.37)
+		(at 38.1 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03ed64ec-a292-4bc1-8668-f3e595031293")
+	)
+	(junction
+		(at 165.1 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1186257c-1fda-4e85-98a7-d3908a638a25")
 	)
 	(junction
 		(at 81.28 53.34)
@@ -484,7 +527,7 @@
 		(uuid "332a1709-32b1-4e26-8883-9910f902b651")
 	)
 	(junction
-		(at 58.42 107.95)
+		(at 142.24 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "360b90b4-5bf2-4b7e-9d61-6405facfe0d6")
@@ -496,25 +539,31 @@
 		(uuid "47091d68-ac7b-487e-95ec-09bd1711ab22")
 	)
 	(junction
-		(at 81.28 166.37)
+		(at 142.24 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4d204011-7eae-42ba-a38c-87b02d1db673")
+	)
+	(junction
+		(at 81.28 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "50f7a3ad-5ccb-4a50-a100-70edd9fdc8b7")
 	)
 	(junction
-		(at 81.28 107.95)
+		(at 165.1 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64cb35a2-70f1-4b3e-acc8-fa27d8674905")
 	)
 	(junction
-		(at 58.42 166.37)
+		(at 58.42 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e11cd79-e490-43c5-a196-4712b7e5e953")
 	)
 	(junction
-		(at 38.1 107.95)
+		(at 121.92 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85317d0c-7d9a-4181-8eb8-fbb731a529ec")
@@ -525,9 +574,15 @@
 		(color 0 0 0 0)
 		(uuid "b698ac2b-3a07-4603-9729-520c7e19d11b")
 	)
+	(junction
+		(at 121.92 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f94aea84-be67-4b3f-bdc8-b0561dcb827b")
+	)
 	(wire
 		(pts
-			(xy 38.1 107.95) (xy 58.42 107.95)
+			(xy 121.92 53.34) (xy 142.24 53.34)
 		)
 		(stroke
 			(width 0)
@@ -537,7 +592,17 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 166.37) (xy 38.1 180.34)
+			(xy 142.24 101.6) (xy 165.1 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18c1373b-add0-4573-9656-60319cd81516")
+	)
+	(wire
+		(pts
+			(xy 38.1 101.6) (xy 38.1 115.57)
 		)
 		(stroke
 			(width 0)
@@ -547,7 +612,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 166.37) (xy 58.42 168.91)
+			(xy 58.42 101.6) (xy 58.42 104.14)
 		)
 		(stroke
 			(width 0)
@@ -567,7 +632,17 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 166.37) (xy 81.28 166.37)
+			(xy 121.92 101.6) (xy 142.24 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40147cb8-75ed-497e-88cd-729f6c579f1e")
+	)
+	(wire
+		(pts
+			(xy 58.42 101.6) (xy 81.28 101.6)
 		)
 		(stroke
 			(width 0)
@@ -587,7 +662,27 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 93.98) (xy 38.1 107.95)
+			(xy 142.24 101.6) (xy 142.24 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fed9407-c797-4b96-b0c5-68e17c6919f7")
+	)
+	(wire
+		(pts
+			(xy 165.1 87.63) (xy 165.1 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64302f82-3590-4351-baa7-a7ff2eed1450")
+	)
+	(wire
+		(pts
+			(xy 121.92 39.37) (xy 121.92 53.34)
 		)
 		(stroke
 			(width 0)
@@ -617,7 +712,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 152.4) (xy 81.28 166.37)
+			(xy 81.28 87.63) (xy 81.28 101.6)
 		)
 		(stroke
 			(width 0)
@@ -637,7 +732,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 166.37) (xy 81.28 180.34)
+			(xy 81.28 101.6) (xy 81.28 115.57)
 		)
 		(stroke
 			(width 0)
@@ -647,7 +742,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 107.95) (xy 81.28 107.95)
+			(xy 142.24 53.34) (xy 165.1 53.34)
 		)
 		(stroke
 			(width 0)
@@ -657,7 +752,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 107.95) (xy 81.28 121.92)
+			(xy 165.1 53.34) (xy 165.1 67.31)
 		)
 		(stroke
 			(width 0)
@@ -667,7 +762,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 107.95) (xy 38.1 121.92)
+			(xy 121.92 53.34) (xy 121.92 67.31)
 		)
 		(stroke
 			(width 0)
@@ -687,7 +782,17 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 166.37) (xy 58.42 166.37)
+			(xy 165.1 101.6) (xy 165.1 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b454e203-20bb-4665-875f-c6282ca69e7d")
+	)
+	(wire
+		(pts
+			(xy 38.1 101.6) (xy 58.42 101.6)
 		)
 		(stroke
 			(width 0)
@@ -707,7 +812,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 93.98) (xy 81.28 107.95)
+			(xy 165.1 39.37) (xy 165.1 53.34)
 		)
 		(stroke
 			(width 0)
@@ -717,7 +822,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 107.95) (xy 58.42 110.49)
+			(xy 142.24 53.34) (xy 142.24 55.88)
 		)
 		(stroke
 			(width 0)
@@ -727,13 +832,220 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 152.4) (xy 38.1 166.37)
+			(xy 38.1 87.63) (xy 38.1 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e801eb52-e09f-43f4-8529-f291b6a9a7a7")
+	)
+	(wire
+		(pts
+			(xy 121.92 87.63) (xy 121.92 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ede2d3fb-42c9-4f0e-b1fa-811e25922d39")
+	)
+	(wire
+		(pts
+			(xy 121.92 101.6) (xy 121.92 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5379101-8358-4c8d-96d9-b976de22348d")
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 129.54 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05855301-b88c-4f43-8f1b-e8338f4d443e")
+		(property "Reference" "FID12"
+			(at 131.699 175.2278 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 131.699 177.8322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
+			(at 129.54 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 129.54 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 129.54 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 129.54 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 129.54 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
+					(reference "FID12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05f99a0f-d045-4bef-a465-af86f76713f9")
+		(property "Reference" "#PWR036"
+			(at 142.24 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 142.24 108.254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 142.24 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d95fde15-5dbd-44ca-9fc4-780a8185b658")
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -814,8 +1126,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:Fiducial")
-		(at 133.35 163.83 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 121.92 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -823,10 +1135,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1d48ce15-5d26-45db-8ae0-d28b0f222a7b")
-		(property "Reference" "FID7"
-			(at 135.509 162.5278 0)
+		(uuid "1c43bf8f-0dcf-476f-9e39-f30d15ced70c")
+		(property "Reference" "H13"
+			(at 124.46 82.627 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -836,8 +1147,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Fiducial"
-			(at 135.509 165.1322 0)
+		(property "Value" "MountingHole_Pad"
+			(at 104.394 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -847,8 +1158,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 133.35 163.83 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 121.92 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -859,7 +1170,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 163.83 0)
+			(at 121.92 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -869,30 +1180,8 @@
 				)
 			)
 		)
-		(property "Description" "Fiducial Marker"
-			(at 133.35 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Number" ""
-			(at 133.35 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part Number" ""
-			(at 133.35 163.83 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 121.92 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -903,7 +1192,140 @@
 			)
 		)
 		(property "Link" ""
-			(at 133.35 163.83 0)
+			(at 121.92 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 121.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 121.92 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "228d8b82-6280-440d-a2bb-aaf5af557d44")
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
+					(reference "H13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 85.09 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d48ce15-5d26-45db-8ae0-d28b0f222a7b")
+		(property "Reference" "FID7"
+			(at 87.249 175.2278 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 87.249 177.8322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
+			(at 85.09 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 85.09 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 85.09 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 85.09 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 85.09 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -924,7 +1346,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 110.49 0)
+		(at 142.24 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -935,7 +1357,7 @@
 		(fields_autoplaced yes)
 		(uuid "30249276-d6fa-43c5-893b-66d4d9f2d045")
 		(property "Reference" "#PWR034"
-			(at 58.42 116.84 0)
+			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -946,7 +1368,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 114.604 0)
+			(at 142.24 59.994 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -956,7 +1378,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 110.49 0)
+			(at 142.24 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -967,7 +1389,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 110.49 0)
+			(at 142.24 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -978,7 +1400,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 110.49 0)
+			(at 142.24 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1002,7 +1424,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 38.1 124.46 180)
+		(at 121.92 69.85 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1012,7 +1434,7 @@
 		(dnp no)
 		(uuid "3f77460c-38a4-42c0-beef-0d2ec74c41ff")
 		(property "Reference" "H6"
-			(at 40.64 124.537 0)
+			(at 124.46 69.927 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1023,7 +1445,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 20.32 124.46 0)
+			(at 104.14 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1034,7 +1456,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 38.1 124.46 0)
+			(at 121.92 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1045,7 +1467,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 124.46 0)
+			(at 121.92 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1056,7 +1478,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 38.1 124.46 0)
+			(at 121.92 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1067,7 +1489,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 38.1 124.46 0)
+			(at 121.92 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1077,7 +1499,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 38.1 124.46 0)
+			(at 121.92 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1088,7 +1510,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 38.1 124.46 0)
+			(at 121.92 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1112,7 +1534,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 133.35 105.41 0)
+		(at 53.34 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1123,7 +1545,7 @@
 		(fields_autoplaced yes)
 		(uuid "52538a06-53e0-48b3-862b-ebed52373d2b")
 		(property "Reference" "FID4"
-			(at 135.509 104.1078 0)
+			(at 55.499 175.2278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1134,7 +1556,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 135.509 106.7122 0)
+			(at 55.499 177.8322 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1145,7 +1567,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 133.35 105.41 0)
+			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1156,7 +1578,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 105.41 0)
+			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1167,7 +1589,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 133.35 105.41 0)
+			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1178,7 +1600,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 133.35 105.41 0)
+			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1189,7 +1611,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 133.35 105.41 0)
+			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1200,7 +1622,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 133.35 105.41 0)
+			(at 53.34 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1221,7 +1643,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 168.91 0)
+		(at 58.42 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1232,7 +1654,7 @@
 		(fields_autoplaced yes)
 		(uuid "52953293-91e5-4ccc-9243-cb3a76e3a27c")
 		(property "Reference" "#PWR035"
-			(at 58.42 175.26 0)
+			(at 58.42 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1243,7 +1665,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 173.024 0)
+			(at 58.42 108.254 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1253,7 +1675,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 168.91 0)
+			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1264,7 +1686,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 168.91 0)
+			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1275,7 +1697,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 168.91 0)
+			(at 58.42 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1409,7 +1831,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 146.05 105.41 0)
+		(at 66.04 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1420,7 +1842,7 @@
 		(fields_autoplaced yes)
 		(uuid "534e1e40-7b6f-43ba-be23-70f22e31a9d8")
 		(property "Reference" "FID6"
-			(at 148.209 104.1078 0)
+			(at 68.199 175.2278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1431,7 +1853,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 148.209 106.7122 0)
+			(at 68.199 177.8322 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1442,7 +1864,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 146.05 105.41 0)
+			(at 66.04 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1453,7 +1875,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 105.41 0)
+			(at 66.04 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1464,7 +1886,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 146.05 105.41 0)
+			(at 66.04 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1475,7 +1897,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 146.05 105.41 0)
+			(at 66.04 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1486,7 +1908,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 146.05 105.41 0)
+			(at 66.04 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1497,7 +1919,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 146.05 105.41 0)
+			(at 66.04 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1518,7 +1940,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 133.35 50.8 0)
+		(at 116.84 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1527,9 +1949,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "59f09914-0771-4c9f-b029-13e76cee70bf")
-		(property "Reference" "FID1"
-			(at 135.509 49.4978 0)
+		(uuid "54ab61c2-75fa-4230-baed-8e0dd28fb96f")
+		(property "Reference" "FID11"
+			(at 118.999 186.6578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1540,7 +1962,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 135.509 52.1022 0)
+			(at 118.999 189.2622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1551,7 +1973,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 133.35 50.8 0)
+			(at 116.84 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1562,7 +1984,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 50.8 0)
+			(at 116.84 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1573,7 +1995,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 133.35 50.8 0)
+			(at 116.84 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1584,7 +2006,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 133.35 50.8 0)
+			(at 116.84 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1595,7 +2017,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 133.35 50.8 0)
+			(at 116.84 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1606,7 +2028,116 @@
 			)
 		)
 		(property "Link" ""
-			(at 133.35 50.8 0)
+			(at 116.84 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
+					(reference "FID11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 21.59 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59f09914-0771-4c9f-b029-13e76cee70bf")
+		(property "Reference" "FID1"
+			(at 23.749 175.2278 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 23.749 177.8322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
+			(at 21.59 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 21.59 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 21.59 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 21.59 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 21.59 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1627,7 +2158,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 81.28 149.86 0)
+		(at 81.28 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1637,7 +2168,7 @@
 		(dnp no)
 		(uuid "5c0f5422-2188-47a4-b967-3bb117a7e9db")
 		(property "Reference" "H11"
-			(at 76.454 147.066 0)
+			(at 76.454 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1648,7 +2179,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 83.82 149.783 0)
+			(at 83.82 85.013 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1659,7 +2190,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 81.28 149.86 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1670,7 +2201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 149.86 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1681,7 +2212,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 81.28 149.86 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1692,7 +2223,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 81.28 149.86 0)
+			(at 81.28 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1702,7 +2233,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 81.28 149.86 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1713,7 +2244,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 81.28 149.86 0)
+			(at 81.28 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1737,7 +2268,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 133.35 62.23 0)
+		(at 21.59 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1748,7 +2279,7 @@
 		(fields_autoplaced yes)
 		(uuid "741d35b4-4cbf-43f7-83d0-4fedbd61ec02")
 		(property "Reference" "FID3"
-			(at 135.509 60.9278 0)
+			(at 23.749 186.6578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1759,7 +2290,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 135.509 63.5322 0)
+			(at 23.749 189.2622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1770,7 +2301,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 133.35 62.23 0)
+			(at 21.59 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1781,7 +2312,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 62.23 0)
+			(at 21.59 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1792,7 +2323,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 133.35 62.23 0)
+			(at 21.59 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1803,7 +2334,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 133.35 62.23 0)
+			(at 21.59 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1814,7 +2345,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 133.35 62.23 0)
+			(at 21.59 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1825,7 +2356,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 133.35 62.23 0)
+			(at 21.59 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1846,7 +2377,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 38.1 149.86 0)
+		(at 165.1 118.11 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1854,31 +2385,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "79eb5c32-8a9c-4f5b-a9cf-1780076625b4")
-		(property "Reference" "H9"
-			(at 40.64 147.397 0)
+		(uuid "76272da9-7fb9-4531-9993-27bd276127ee")
+		(property "Reference" "H16"
+			(at 160.274 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 20.574 149.86 0)
+			(at 167.64 120.573 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 38.1 149.86 0)
+			(at 165.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1889,7 +2420,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 149.86 0)
+			(at 165.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1900,7 +2431,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 38.1 149.86 0)
+			(at 165.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1911,7 +2442,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 38.1 149.86 0)
+			(at 165.1 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1921,7 +2452,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 38.1 149.86 0)
+			(at 165.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1932,7 +2463,117 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 38.1 149.86 0)
+			(at 165.1 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b5828d8-fb61-4d37-bd99-3690173b8ffa")
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
+					(reference "H16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 38.1 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79eb5c32-8a9c-4f5b-a9cf-1780076625b4")
+		(property "Reference" "H9"
+			(at 40.64 82.627 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.574 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 38.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 38.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 38.1 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 38.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 38.1 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1956,7 +2597,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 146.05 163.83 0)
+		(at 97.79 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1967,7 +2608,7 @@
 		(fields_autoplaced yes)
 		(uuid "85568264-add4-4984-a56d-eadb2f3b6be7")
 		(property "Reference" "FID9"
-			(at 148.209 162.5278 0)
+			(at 99.949 175.2278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1978,7 +2619,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 148.209 165.1322 0)
+			(at 99.949 177.8322 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1989,7 +2630,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 146.05 163.83 0)
+			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2000,7 +2641,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 163.83 0)
+			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2011,7 +2652,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 146.05 163.83 0)
+			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2022,7 +2663,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 146.05 163.83 0)
+			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2033,7 +2674,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 146.05 163.83 0)
+			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2044,7 +2685,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 146.05 163.83 0)
+			(at 97.79 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2064,8 +2705,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:Fiducial")
-		(at 146.05 50.8 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 121.92 118.11 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2073,32 +2714,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "90a045ec-c1fa-432a-b059-d7164f15f3b8")
-		(property "Reference" "FID2"
-			(at 148.209 49.4978 0)
+		(uuid "8ab9fb66-0b97-4984-abad-a65ac2f2c14c")
+		(property "Reference" "H14"
+			(at 124.46 118.187 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "Fiducial"
-			(at 148.209 52.1022 0)
+		(property "Value" "MountingHole_Pad"
+			(at 104.14 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 146.05 50.8 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 121.92 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2109,7 +2749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 50.8 0)
+			(at 121.92 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2119,30 +2759,8 @@
 				)
 			)
 		)
-		(property "Description" "Fiducial Marker"
-			(at 146.05 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Number" ""
-			(at 146.05 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part Number" ""
-			(at 146.05 50.8 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 121.92 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2153,7 +2771,140 @@
 			)
 		)
 		(property "Link" ""
-			(at 146.05 50.8 0)
+			(at 121.92 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 121.92 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 121.92 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9a12f18-bff5-475f-8e00-9edb6ce49b26")
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
+					(reference "H14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 34.29 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90a045ec-c1fa-432a-b059-d7164f15f3b8")
+		(property "Reference" "FID2"
+			(at 36.449 175.2278 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 36.449 177.8322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
+			(at 34.29 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 34.29 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 34.29 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 34.29 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 34.29 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2284,7 +3035,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 81.28 91.44 0)
+		(at 165.1 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2294,7 +3045,7 @@
 		(dnp no)
 		(uuid "995f5dce-3a8c-4902-9d60-4f86be7ebb94")
 		(property "Reference" "H7"
-			(at 76.454 88.646 0)
+			(at 160.274 34.036 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2305,7 +3056,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 83.82 91.363 0)
+			(at 167.64 36.753 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2316,7 +3067,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 81.28 91.44 0)
+			(at 165.1 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2327,7 +3078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 91.44 0)
+			(at 165.1 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2338,7 +3089,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 81.28 91.44 0)
+			(at 165.1 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2349,7 +3100,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 81.28 91.44 0)
+			(at 165.1 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2359,7 +3110,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 81.28 91.44 0)
+			(at 165.1 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2370,7 +3121,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 81.28 91.44 0)
+			(at 165.1 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2393,8 +3144,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 38.1 91.44 0)
+		(lib_id "Mechanical:Fiducial")
+		(at 116.84 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2402,9 +3153,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a66ec3e4-0ff9-4936-ac2e-667bf378afb8")
-		(property "Reference" "H5"
-			(at 40.64 88.977 0)
+		(fields_autoplaced yes)
+		(uuid "9fcdd450-f375-4d3c-a04b-4bfc1bca5782")
+		(property "Reference" "FID10"
+			(at 118.999 175.2278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2414,8 +3166,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
-			(at 20.574 91.44 0)
+		(property "Value" "Fiducial"
+			(at 118.999 177.8322 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2425,8 +3177,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 38.1 91.44 0)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
+			(at 116.84 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2437,7 +3189,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 91.44 0)
+			(at 116.84 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2447,19 +3199,9 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 38.1 91.44 0)
+		(property "Description" "Fiducial Marker"
+			(at 116.84 176.53 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Link" ""
-			(at 38.1 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2469,7 +3211,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 38.1 91.44 0)
+			(at 116.84 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2480,7 +3222,125 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 38.1 91.44 0)
+			(at 116.84 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 116.84 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
+					(reference "FID10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 121.92 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a66ec3e4-0ff9-4936-ac2e-667bf378afb8")
+		(property "Reference" "H5"
+			(at 124.46 34.367 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 104.394 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 121.92 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 121.92 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 121.92 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 121.92 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 121.92 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2504,7 +3364,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 133.35 116.84 0)
+		(at 53.34 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2515,7 +3375,7 @@
 		(fields_autoplaced yes)
 		(uuid "ac88a7ed-9ad3-4248-9168-c6eda862ec33")
 		(property "Reference" "FID5"
-			(at 135.509 115.5378 0)
+			(at 55.499 186.6578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2526,7 +3386,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 135.509 118.1422 0)
+			(at 55.499 189.2622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2537,7 +3397,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 133.35 116.84 0)
+			(at 53.34 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2548,7 +3408,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 116.84 0)
+			(at 53.34 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2559,7 +3419,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 133.35 116.84 0)
+			(at 53.34 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2570,7 +3430,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 133.35 116.84 0)
+			(at 53.34 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2581,7 +3441,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 133.35 116.84 0)
+			(at 53.34 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2592,7 +3452,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 133.35 116.84 0)
+			(at 53.34 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2723,7 +3583,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 81.28 182.88 180)
+		(at 81.28 118.11 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2733,7 +3593,7 @@
 		(dnp no)
 		(uuid "d62dced4-db8a-4119-a7bd-a0f77adfd732")
 		(property "Reference" "H12"
-			(at 76.454 182.626 0)
+			(at 76.454 117.856 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2744,7 +3604,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 83.82 185.343 0)
+			(at 83.82 120.573 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2755,7 +3615,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 81.28 182.88 0)
+			(at 81.28 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2766,7 +3626,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 182.88 0)
+			(at 81.28 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2777,7 +3637,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 81.28 182.88 0)
+			(at 81.28 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2788,7 +3648,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 81.28 182.88 0)
+			(at 81.28 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2798,7 +3658,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 81.28 182.88 0)
+			(at 81.28 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2809,7 +3669,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 81.28 182.88 0)
+			(at 81.28 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2833,7 +3693,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 38.1 182.88 180)
+		(at 38.1 118.11 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2843,7 +3703,7 @@
 		(dnp no)
 		(uuid "e4c544c6-1174-485a-9a3f-8047f7ae063d")
 		(property "Reference" "H10"
-			(at 40.64 182.957 0)
+			(at 40.64 118.187 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2854,7 +3714,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 20.32 182.88 0)
+			(at 20.32 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2865,7 +3725,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 38.1 182.88 0)
+			(at 38.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2876,7 +3736,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 182.88 0)
+			(at 38.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2887,7 +3747,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 38.1 182.88 0)
+			(at 38.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2898,7 +3758,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 38.1 182.88 0)
+			(at 38.1 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2908,7 +3768,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 38.1 182.88 0)
+			(at 38.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2919,7 +3779,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 38.1 182.88 0)
+			(at 38.1 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2943,7 +3803,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 81.28 124.46 180)
+		(at 165.1 69.85 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2953,7 +3813,7 @@
 		(dnp no)
 		(uuid "e9b8bfc6-8121-4647-88ac-3ce216c86ba3")
 		(property "Reference" "H8"
-			(at 76.454 124.206 0)
+			(at 160.274 69.596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2964,7 +3824,7 @@
 			)
 		)
 		(property "Value" "MountingHole_Pad"
-			(at 83.82 126.923 0)
+			(at 167.64 72.313 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2975,7 +3835,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
-			(at 81.28 124.46 0)
+			(at 165.1 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2986,7 +3846,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 124.46 0)
+			(at 165.1 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2997,7 +3857,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 81.28 124.46 0)
+			(at 165.1 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3008,7 +3868,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 81.28 124.46 0)
+			(at 165.1 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3018,7 +3878,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 81.28 124.46 0)
+			(at 165.1 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3029,7 +3889,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 81.28 124.46 0)
+			(at 165.1 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3163,7 +4023,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 133.35 175.26 0)
+		(at 85.09 187.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3174,7 +4034,7 @@
 		(fields_autoplaced yes)
 		(uuid "f288e1d5-8703-45db-aa3f-89b9b9026287")
 		(property "Reference" "FID8"
-			(at 135.509 173.9578 0)
+			(at 87.249 186.6578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3185,7 +4045,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 135.509 176.5622 0)
+			(at 87.249 189.2622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3196,7 +4056,7 @@
 			)
 		)
 		(property "Footprint" "Fiducial:Fiducial_1mm_Mask3mm"
-			(at 133.35 175.26 0)
+			(at 85.09 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3207,7 +4067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 175.26 0)
+			(at 85.09 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3218,7 +4078,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 133.35 175.26 0)
+			(at 85.09 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3229,7 +4089,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 133.35 175.26 0)
+			(at 85.09 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3240,7 +4100,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 133.35 175.26 0)
+			(at 85.09 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3251,7 +4111,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 133.35 175.26 0)
+			(at 85.09 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3265,6 +4125,116 @@
 			(project "DD_RF-Couplers"
 				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
 					(reference "FID8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 165.1 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa8f6695-1e08-4992-8365-20ebf66b224b")
+		(property "Reference" "H15"
+			(at 160.274 82.296 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 167.64 85.013 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 165.1 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Number" ""
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" ""
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24028a06-d5f2-49e1-8cb6-77bcfa4774de")
+		)
+		(instances
+			(project "DD_RF-Couplers"
+				(path "/c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b/d3a21453-2ad8-4518-9058-2af594fbf9f7"
+					(reference "H15")
 					(unit 1)
 				)
 			)

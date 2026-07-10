@@ -686,7 +686,7 @@
       "specctra_dsn": "",
       "vrml": ""
     },
-    "page_layout_descr_file": ""
+    "page_layout_descr_file": "kicad-embed://DD_Solve_Labs_PCB.kicad_wks"
   },
   "schematic": {
     "annotate_start_num": 0,
@@ -942,7 +942,7 @@
         "uuid": "c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b"
       }
     ],
-    "used_designators": "txt9,txt12,txt23-33,Graphics5-6",
+    "used_designators": "H13-16,txt9,txt12,txt23-36,Graphics5-6,FID10-12,#PWR36",
     "variants": []
   },
   "sheets": [
