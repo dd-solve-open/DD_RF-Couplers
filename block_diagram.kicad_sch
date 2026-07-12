@@ -69,6 +69,28 @@
 		)
 		(uuid "a8495ead-4120-447e-b639-b2d7cfebfac8")
 	)
+	(text_box "Calibration"
+		(exclude_from_sim no)
+		(at 215.9 78.74 0)
+		(size 22.606 21.844)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(color 255 114 0 1)
+			)
+			(href "#3")
+		)
+		(uuid "bedd9c6e-2bc1-40eb-9ae5-cd4be12db811")
+	)
 	(text_box "Lange \n6 dB"
 		(exclude_from_sim no)
 		(at 113.03 78.486 0)
