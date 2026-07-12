@@ -37,23 +37,9 @@
 		)
 		(uuid "0b6151c4-5375-488b-8ef1-d04f870cd9e1")
 	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 103.378 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#17")
-		)
-		(uuid "0cd7f7de-e514-4c03-86ce-329765bb7666")
-	)
 	(text "2"
 		(exclude_from_sim no)
-		(at 90.678 65.278 0)
+		(at 136.144 94.488 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -65,79 +51,9 @@
 		)
 		(uuid "203b186d-49e4-42b1-9ba0-233a717c908d")
 	)
-	(text "19"
-		(exclude_from_sim no)
-		(at 189.738 118.618 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#19")
-		)
-		(uuid "274098a6-a305-4ee4-a08f-cc9555dcf317")
-	)
-	(text "16"
-		(exclude_from_sim no)
-		(at 189.738 95.758 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#16")
-		)
-		(uuid "3441c676-ba07-40a5-b1f2-f0bc9eddff1e")
-	)
-	(text "10"
-		(exclude_from_sim no)
-		(at 90.678 126.238 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#10")
-		)
-		(uuid "3e71d7ed-1158-4392-b888-ee45d48a7f8a")
-	)
-	(text "14"
-		(exclude_from_sim no)
-		(at 189.738 80.518 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#14")
-		)
-		(uuid "452ee9e5-8a8c-4821-b592-62525d1ff955")
-	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 57.658 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#11")
-		)
-		(uuid "4a2da428-f580-4186-a62c-b2904805dee4")
-	)
 	(text "4"
 		(exclude_from_sim no)
-		(at 90.678 80.518 0)
+		(at 136.144 109.728 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -148,20 +64,6 @@
 			(href "#4")
 		)
 		(uuid "50809c71-98d0-4417-9537-feb328945c44")
-	)
-	(text "17"
-		(exclude_from_sim no)
-		(at 189.738 103.378 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#17")
-		)
-		(uuid "50f627bb-e4d1-4d29-9855-6155f2934b6e")
 	)
 	(text "Z-CTRL"
 		(exclude_from_sim no)
@@ -177,7 +79,7 @@
 	)
 	(text "Index"
 		(exclude_from_sim no)
-		(at 100.838 44.958 0)
+		(at 146.304 74.168 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -189,37 +91,9 @@
 		)
 		(uuid "541388a2-bad2-43d0-9684-7e6df9c5dcfd")
 	)
-	(text "13"
-		(exclude_from_sim no)
-		(at 189.738 72.898 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#13")
-		)
-		(uuid "58ab70ed-df17-4fd3-bd2a-1f200a8962db")
-	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 95.758 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#16")
-		)
-		(uuid "594c6d82-06dd-4f91-8829-3e86d5418ebc")
-	)
 	(text "3"
 		(exclude_from_sim no)
-		(at 90.678 72.898 0)
+		(at 136.144 102.108 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -231,65 +105,9 @@
 		)
 		(uuid "5b9479d3-3aff-4071-bbca-3d5d079773f8")
 	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 100.838 126.238 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#10")
-		)
-		(uuid "5d1d78c1-b8fc-427c-bb09-f5308a21df3c")
-	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 88.138 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#15")
-		)
-		(uuid "5e275d6c-bde2-42ca-8af5-c8bea7f46437")
-	)
-	(text "20"
-		(exclude_from_sim no)
-		(at 189.738 126.238 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#20")
-		)
-		(uuid "63e957dc-3cf7-444f-b49d-99bf8ef43015")
-	)
-	(text "9"
-		(exclude_from_sim no)
-		(at 90.678 118.618 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#9")
-		)
-		(uuid "654f959d-4ce9-48d6-aac0-fb88ff07d648")
-	)
 	(text "8"
 		(exclude_from_sim no)
-		(at 90.678 110.998 0)
+		(at 136.144 140.208 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -301,37 +119,9 @@
 		)
 		(uuid "69b1519b-01f3-4040-a1c7-381b6c11bdc4")
 	)
-	(text "18"
-		(exclude_from_sim no)
-		(at 189.738 110.998 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#18")
-		)
-		(uuid "71577cf2-768b-403c-a41f-5a4d2838dd29")
-	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 80.518 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#14")
-		)
-		(uuid "75a44350-e46b-4548-9ab9-1568d618eea1")
-	)
 	(text "${SHEET_NAME_1}"
 		(exclude_from_sim no)
-		(at 100.838 57.658 0)
+		(at 146.304 86.868 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -355,34 +145,6 @@
 		)
 		(uuid "84e448f6-4afd-4d64-9007-1404059bb722")
 	)
-	(text "12"
-		(exclude_from_sim no)
-		(at 189.738 65.278 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#12")
-		)
-		(uuid "92d9a5ea-637f-4bfc-8fb3-41a76fb31b56")
-	)
-	(text "Index"
-		(exclude_from_sim no)
-		(at 199.898 44.958 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 3 3)
-				(bold yes)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "940f3035-b848-49d6-9e69-797fb99f98b2")
-	)
 	(text "DIGITAL"
 		(exclude_from_sim no)
 		(at 53.34 189.992 0)
@@ -397,7 +159,7 @@
 	)
 	(text "1"
 		(exclude_from_sim no)
-		(at 90.678 57.658 0)
+		(at 136.144 86.868 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -409,23 +171,9 @@
 		)
 		(uuid "967745fc-a2ad-4170-896e-3e73d0af06bb")
 	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 72.898 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#13")
-		)
-		(uuid "98ee45fc-5d49-4ad5-ba29-1beee3e29a39")
-	)
 	(text "Page"
 		(exclude_from_sim no)
-		(at 90.678 44.958 0)
+		(at 136.144 74.168 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -437,51 +185,9 @@
 		)
 		(uuid "a3152d9f-bd2d-466a-bbe6-3fbc6d3cf3cb")
 	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 126.238 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#20")
-		)
-		(uuid "b0314504-b73d-47a6-a0f4-ad568f8cb255")
-	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 110.998 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#18")
-		)
-		(uuid "b1f3a582-14b5-42bf-a9ca-850744779f08")
-	)
-	(text "Page"
-		(exclude_from_sim no)
-		(at 189.738 44.958 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 3 3)
-				(bold yes)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-		)
-		(uuid "b21d0444-9adf-4128-9382-53a7e2073530")
-	)
 	(text "6"
 		(exclude_from_sim no)
-		(at 90.678 95.758 0)
+		(at 136.144 124.968 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -495,7 +201,7 @@
 	)
 	(text "5"
 		(exclude_from_sim no)
-		(at 90.678 88.138 0)
+		(at 136.144 117.348 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -506,20 +212,6 @@
 			(href "#5")
 		)
 		(uuid "c8127439-10fd-4810-82b6-5b492baa0f6d")
-	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 118.618 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#19")
-		)
-		(uuid "d7c572fe-c9f8-4c70-a254-ca605f920237")
 	)
 	(text "GND"
 		(exclude_from_sim no)
@@ -535,7 +227,7 @@
 	)
 	(text "7"
 		(exclude_from_sim no)
-		(at 90.678 103.378 0)
+		(at 136.144 132.588 0)
 		(effects
 			(font
 				(face "Satoshi Medium")
@@ -546,48 +238,6 @@
 			(href "#7")
 		)
 		(uuid "e012e9a4-8f0e-4855-b653-02b36a485803")
-	)
-	(text "11"
-		(exclude_from_sim no)
-		(at 189.738 57.658 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#11")
-		)
-		(uuid "e0c0be0e-9f18-4abf-a0b1-032fe5cc841e")
-	)
-	(text "${SHEET_NAME_TEMP}"
-		(exclude_from_sim no)
-		(at 199.898 65.278 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 38 48 67 1)
-			)
-			(justify left bottom)
-			(href "#12")
-		)
-		(uuid "e7145394-9049-44a6-9a1a-7045ac882eb6")
-	)
-	(text "15"
-		(exclude_from_sim no)
-		(at 189.738 88.138 0)
-		(effects
-			(font
-				(face "Satoshi Medium")
-				(size 2.5 2.5)
-				(color 255 114 0 1)
-			)
-			(justify right bottom)
-			(href "#15")
-		)
-		(uuid "f3330efb-8417-4aee-9ab9-f97411f2722b")
 	)
 	(text "DIFF-PAIRS"
 		(exclude_from_sim no)
@@ -628,28 +278,6 @@
 	)
 	(polyline
 		(pts
-			(xy 171.958 47.498) (xy 189.738 47.498)
-		)
-		(stroke
-			(width 1)
-			(type dot)
-			(color 38 48 67 1)
-		)
-		(uuid "00c3e9b0-0065-4458-b247-9a918fd3431f")
-	)
-	(polyline
-		(pts
-			(xy 199.898 47.498) (xy 260.858 47.498)
-		)
-		(stroke
-			(width 1)
-			(type dot)
-			(color 38 48 67 1)
-		)
-		(uuid "41fc0147-11f6-4e6c-a092-0cc8d142e1ef")
-	)
-	(polyline
-		(pts
 			(xy 16.764 179.578) (xy 36.83 179.578)
 		)
 		(stroke
@@ -683,7 +311,7 @@
 	)
 	(polyline
 		(pts
-			(xy 100.838 47.498) (xy 161.798 47.498)
+			(xy 146.304 76.708) (xy 207.264 76.708)
 		)
 		(stroke
 			(width 1)
@@ -716,7 +344,7 @@
 	)
 	(polyline
 		(pts
-			(xy 72.898 47.498) (xy 90.678 47.498)
+			(xy 118.364 76.708) (xy 136.144 76.708)
 		)
 		(stroke
 			(width 1)
@@ -737,7 +365,7 @@
 		(uuid "d433f056-ed66-4ffb-8664-c5a96b86f575")
 	)
 	(image
-		(at 55.88 29.845)
+		(at 152.908 45.085)
 		(scale 0.510955)
 		(uuid "a1b4e863-3d50-4e1f-b996-fbc30f44fa4e")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAeIAAABdCAYAAAB5AmW3AAAACXBIWXMAAA7DAAAOwwHHb6hkAAAA"
@@ -3898,7 +3526,7 @@
 		)
 	)
 	(sheet
-		(at 100.584 58.42)
+		(at 146.05 87.63)
 		(size 24.638 6.35)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3914,7 +3542,7 @@
 		)
 		(uuid "3449fbbc-9c6a-4109-aac7-3a6789bd15df")
 		(property "Sheetname" "Block Diagram"
-			(at 100.838 64.262 0)
+			(at 146.304 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3927,7 +3555,7 @@
 			)
 		)
 		(property "Sheetfile" "block_diagram.kicad_sch"
-			(at 100.584 70.4346 0)
+			(at 146.05 99.6446 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3947,7 +3575,7 @@
 		)
 	)
 	(sheet
-		(at 100.33 74.93)
+		(at 145.796 104.14)
 		(size 24.638 5.842)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3963,7 +3591,7 @@
 		)
 		(uuid "5582a3aa-03bb-4ca1-9501-8be47962abf1")
 		(property "Sheetname" "Design Notes"
-			(at 100.584 79.756 0)
+			(at 146.05 108.966 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3976,7 +3604,7 @@
 			)
 		)
 		(property "Sheetfile" "designNotes.kicad_sch"
-			(at 100.33 91.2626 0)
+			(at 145.796 120.4726 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3996,7 +3624,7 @@
 		)
 	)
 	(sheet
-		(at 100.33 90.17)
+		(at 145.796 119.38)
 		(size 24.638 6.35)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4012,7 +3640,7 @@
 		)
 		(uuid "7cb373db-f94a-4702-adb6-a51613f51319")
 		(property "Sheetname" "Measurements"
-			(at 100.838 94.996 0)
+			(at 146.304 124.206 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4025,7 +3653,7 @@
 			)
 		)
 		(property "Sheetfile" "measurements.kicad_sch"
-			(at 100.33 109.3454 0)
+			(at 145.796 138.5554 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4045,7 +3673,7 @@
 		)
 	)
 	(sheet
-		(at 100.33 81.534)
+		(at 145.796 110.744)
 		(size 24.638 6.604)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4061,7 +3689,7 @@
 		)
 		(uuid "93431550-df7d-4f66-afe5-e0f5f1f9675d")
 		(property "Sheetname" "Simulations"
-			(at 100.838 87.376 0)
+			(at 146.304 116.586 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4074,7 +3702,7 @@
 			)
 		)
 		(property "Sheetfile" "simulations.kicad_sch"
-			(at 100.33 100.6606 0)
+			(at 145.796 129.8706 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4094,7 +3722,7 @@
 		)
 	)
 	(sheet
-		(at 100.076 105.664)
+		(at 145.542 134.874)
 		(size 24.892 6.604)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4110,7 +3738,7 @@
 		)
 		(uuid "c73b4c67-0030-42f7-b1df-96469d6c1d6a")
 		(property "Sheetname" "Graphics"
-			(at 100.838 110.236 0)
+			(at 146.304 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4123,7 +3751,7 @@
 			)
 		)
 		(property "Sheetfile" "Graphics.kicad_sch"
-			(at 100.076 125.0446 0)
+			(at 145.542 154.2546 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4143,7 +3771,7 @@
 		)
 	)
 	(sheet
-		(at 100.076 98.298)
+		(at 145.542 127.508)
 		(size 24.892 6.35)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4159,7 +3787,7 @@
 		)
 		(uuid "d3a21453-2ad8-4518-9058-2af594fbf9f7")
 		(property "Sheetname" "Mechanics"
-			(at 100.838 102.616 0)
+			(at 146.304 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4172,7 +3800,7 @@
 			)
 		)
 		(property "Sheetfile" "mechanichs.kicad_sch"
-			(at 100.076 125.2986 0)
+			(at 145.542 154.5086 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4192,7 +3820,7 @@
 		)
 	)
 	(sheet
-		(at 100.584 66.04)
+		(at 146.05 95.25)
 		(size 24.638 6.604)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4208,7 +3836,7 @@
 		)
 		(uuid "f16cba7e-1f49-4989-9312-4389a47ae043")
 		(property "Sheetname" "Couplers scheme"
-			(at 100.838 71.882 0)
+			(at 146.304 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4221,7 +3849,7 @@
 			)
 		)
 		(property "Sheetfile" "main.kicad_sch"
-			(at 100.584 73.2286 0)
+			(at 146.05 102.4386 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

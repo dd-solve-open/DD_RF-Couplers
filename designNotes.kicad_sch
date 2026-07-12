@@ -27,7 +27,7 @@
 	)
 	(text "Diff Pair - 10 dB - 900 MHz"
 		(exclude_from_sim no)
-		(at 29.21 116.7248 0)
+		(at 29.464 118.364 0)
 		(effects
 			(font
 				(face "Satoshi Black")
@@ -41,7 +41,7 @@
 	)
 	(text "Lange Unfolded - 10 dB - 900 MHz"
 		(exclude_from_sim no)
-		(at 29.21 101.9928 0)
+		(at 29.464 103.759 0)
 		(effects
 			(font
 				(face "Satoshi Black")
@@ -55,7 +55,7 @@
 	)
 	(text "Lange - 6 dB - 900 MHz"
 		(exclude_from_sim no)
-		(at 29.21 87.0068 0)
+		(at 29.464 89.535 0)
 		(effects
 			(font
 				(face "Satoshi Black")
@@ -69,7 +69,7 @@
 	)
 	(text "Termination Resistors"
 		(exclude_from_sim no)
-		(at 177.292 36.576 0)
+		(at 203.708 36.576 0)
 		(effects
 			(font
 				(face "Satoshi Black")
@@ -95,7 +95,7 @@
 	)
 	(text "f0 = 900 MHz, Coupler Length"
 		(exclude_from_sim no)
-		(at 29.464 69.2268 0)
+		(at 29.21 70.485 0)
 		(effects
 			(font
 				(face "Satoshi Black")
@@ -107,9 +107,44 @@
 		)
 		(uuid "a07be032-9f3a-40eb-b812-8406e14e4912")
 	)
+	(text "Via Fencing"
+		(exclude_from_sim no)
+		(at 194.056 83.058 0)
+		(effects
+			(font
+				(face "Satoshi Black")
+				(size 3 3)
+				(bold yes)
+				(color 38 48 67 1)
+			)
+		)
+		(uuid "efe431d2-deb0-4093-b526-17dc40a3bfe1")
+	)
+	(text_box "f_{0} = 900 MHz, \ner = (4.4*0.21+3.8*1.065)/3 = 4.57\ner_{eff} = 3.43\nv = c/sqrt(er_{eff}) = Lambda * f_{0} --> Lambda = v/f_{0} = 178 mm\nVia-distance: Lambda/8 = 22 mm, Lambda/20 = 9 mm\n\n\n"
+		(exclude_from_sim no)
+		(at 156.21 85.09 0)
+		(size 116.205 14.7964)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 38 48 67 1)
+			)
+			(justify left)
+		)
+		(uuid "2a6a3e8f-3721-479d-a5a3-dbf74a7c7b98")
+	)
 	(text_box "L_{via} ~ 1 nH (pad diameter = 0.8 mm, hole diameter = 0.4 mm) >> L_{RES}, L_{Trace}\n\nf_{0} = 900 MHz -> XL = 2pi*f*L_{via} = 5.62 Ohm\n\nX_{C} is parallel to the termination resistor -> there is no influence from all packages\n\nX_{L} is in series therefore modifies the reflection coefficient. \n\nrho = (Z_{L} - Z_{0})/(Z_{L} + Z_{0}) = 5.62 / (55.62) ~ -20 dB "
 		(exclude_from_sim no)
-		(at 129.794 55.626 0)
+		(at 156.21 55.626 0)
 		(size 115.951 21.1972)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -131,7 +166,7 @@
 	)
 	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er =4.57, w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 69.37 Ohm, Z_{0} = 36.04 Ohm -> w = 1.98 mm (1.98 + ${CU_CUT}), s = 0.26 mm (0.26 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
-		(at 29.21 117.2328 0)
+		(at 29.21 118.872 0)
 		(size 90.424 10.5292)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -153,7 +188,7 @@
 	)
 	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er = 4.57 --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 123.78 Ohm, Z_{o} = 79.85 Ohm -> w = 0.50 mm (0.50 + ${CU_CUT}), s = 1.01 mm (1.01 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
-		(at 29.21 102.5008 0)
+		(at 29.21 104.14 0)
 		(size 90.424 10.5292)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -175,7 +210,7 @@
 	)
 	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 6 dB -> Z_{e} = 142.67 Ohm, Z_{o} = 67.88 Ohm -> w = 0.45 mm (0.45 + ${CU_CUT}), s = 0.47 mm (0.47 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
-		(at 29.21 87.5148 0)
+		(at 29.21 90.17 0)
 		(size 90.424 10.5292)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -197,7 +232,7 @@
 	)
 	(text_box "f_{0} = 900 MHz, \ner = (4.4*0.21+3.8*1.065)/3 = 4.57\nL = Lambda/4 --> Lambda = 4*L\ner_{eff} = 3.43\nv = c/sqrt(er_{eff}) = Lambda * f_{0} = 4*L*f_{0} --> L = c/[4*sqrt(er)*f_{0}] ~ 45 mm (45 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
-		(at 29.464 69.7348 0)
+		(at 29.21 71.12 0)
 		(size 90.424 14.7964)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -243,7 +278,7 @@
 		(cells
 			(table_cell "Case"
 				(exclude_from_sim no)
-				(at 129.794 43.18 0)
+				(at 156.21 43.18 0)
 				(size 8.89 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -262,7 +297,7 @@
 			)
 			(table_cell "Lenght [mm]"
 				(exclude_from_sim no)
-				(at 138.684 43.18 0)
+				(at 165.1 43.18 0)
 				(size 15.24 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -281,7 +316,7 @@
 			)
 			(table_cell "Width [mm]"
 				(exclude_from_sim no)
-				(at 153.924 43.18 0)
+				(at 180.34 43.18 0)
 				(size 14.732 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -300,7 +335,7 @@
 			)
 			(table_cell "Height [mm]"
 				(exclude_from_sim no)
-				(at 168.656 43.18 0)
+				(at 195.072 43.18 0)
 				(size 14.478 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -319,7 +354,7 @@
 			)
 			(table_cell "C_{RES} [pF]"
 				(exclude_from_sim no)
-				(at 183.134 43.18 0)
+				(at 209.55 43.18 0)
 				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -338,7 +373,7 @@
 			)
 			(table_cell "XC_{RES} [Ohm] f_{0}=900 MHz"
 				(exclude_from_sim no)
-				(at 195.58 43.18 0)
+				(at 221.996 43.18 0)
 				(size 24.765 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -357,7 +392,7 @@
 			)
 			(table_cell "L_{RES} [nH]"
 				(exclude_from_sim no)
-				(at 220.345 43.18 0)
+				(at 246.761 43.18 0)
 				(size 12.954 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -376,7 +411,7 @@
 			)
 			(table_cell "L_{Trace} [nH]"
 				(exclude_from_sim no)
-				(at 233.299 43.18 0)
+				(at 259.715 43.18 0)
 				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -395,7 +430,7 @@
 			)
 			(table_cell "0201"
 				(exclude_from_sim no)
-				(at 129.794 45.974 0)
+				(at 156.21 45.974 0)
 				(size 8.89 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -416,7 +451,7 @@
 			)
 			(table_cell "0.51"
 				(exclude_from_sim no)
-				(at 138.684 45.974 0)
+				(at 165.1 45.974 0)
 				(size 15.24 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -434,7 +469,7 @@
 			)
 			(table_cell "0.25"
 				(exclude_from_sim no)
-				(at 153.924 45.974 0)
+				(at 180.34 45.974 0)
 				(size 14.732 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -452,7 +487,7 @@
 			)
 			(table_cell "0.23"
 				(exclude_from_sim no)
-				(at 168.656 45.974 0)
+				(at 195.072 45.974 0)
 				(size 14.478 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -470,7 +505,7 @@
 			)
 			(table_cell "0.0206"
 				(exclude_from_sim no)
-				(at 183.134 45.974 0)
+				(at 209.55 45.974 0)
 				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -488,7 +523,7 @@
 			)
 			(table_cell "8588"
 				(exclude_from_sim no)
-				(at 195.58 45.974 0)
+				(at 221.996 45.974 0)
 				(size 24.765 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -506,7 +541,7 @@
 			)
 			(table_cell "1.73E-5"
 				(exclude_from_sim no)
-				(at 220.345 45.974 0)
+				(at 246.761 45.974 0)
 				(size 12.954 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -524,7 +559,7 @@
 			)
 			(table_cell "0.02"
 				(exclude_from_sim no)
-				(at 233.299 45.974 0)
+				(at 259.715 45.974 0)
 				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -542,7 +577,7 @@
 			)
 			(table_cell "0402"
 				(exclude_from_sim no)
-				(at 129.794 48.768 0)
+				(at 156.21 48.768 0)
 				(size 8.89 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -563,7 +598,7 @@
 			)
 			(table_cell "1.02"
 				(exclude_from_sim no)
-				(at 138.684 48.768 0)
+				(at 165.1 48.768 0)
 				(size 15.24 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -581,7 +616,7 @@
 			)
 			(table_cell "0.51"
 				(exclude_from_sim no)
-				(at 153.924 48.768 0)
+				(at 180.34 48.768 0)
 				(size 14.732 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -599,7 +634,7 @@
 			)
 			(table_cell "0.35"
 				(exclude_from_sim no)
-				(at 168.656 48.768 0)
+				(at 195.072 48.768 0)
 				(size 14.478 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -617,7 +652,7 @@
 			)
 			(table_cell "0.0262"
 				(exclude_from_sim no)
-				(at 183.134 48.768 0)
+				(at 209.55 48.768 0)
 				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -635,7 +670,7 @@
 			)
 			(table_cell "6752"
 				(exclude_from_sim no)
-				(at 195.58 48.768 0)
+				(at 221.996 48.768 0)
 				(size 24.765 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -653,7 +688,7 @@
 			)
 			(table_cell "1.89E-3"
 				(exclude_from_sim no)
-				(at 220.345 48.768 0)
+				(at 246.761 48.768 0)
 				(size 12.954 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -671,7 +706,7 @@
 			)
 			(table_cell "0.04"
 				(exclude_from_sim no)
-				(at 233.299 48.768 0)
+				(at 259.715 48.768 0)
 				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -689,7 +724,7 @@
 			)
 			(table_cell "0603"
 				(exclude_from_sim no)
-				(at 129.794 51.562 0)
+				(at 156.21 51.562 0)
 				(size 8.89 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -708,7 +743,7 @@
 			)
 			(table_cell "1.626"
 				(exclude_from_sim no)
-				(at 138.684 51.562 0)
+				(at 165.1 51.562 0)
 				(size 15.24 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -726,7 +761,7 @@
 			)
 			(table_cell "0.813"
 				(exclude_from_sim no)
-				(at 153.924 51.562 0)
+				(at 180.34 51.562 0)
 				(size 14.732 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -744,7 +779,7 @@
 			)
 			(table_cell "0.45"
 				(exclude_from_sim no)
-				(at 168.656 51.562 0)
+				(at 195.072 51.562 0)
 				(size 14.478 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -762,7 +797,7 @@
 			)
 			(table_cell "0.0403"
 				(exclude_from_sim no)
-				(at 183.134 51.562 0)
+				(at 209.55 51.562 0)
 				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -780,7 +815,7 @@
 			)
 			(table_cell "4390"
 				(exclude_from_sim no)
-				(at 195.58 51.562 0)
+				(at 221.996 51.562 0)
 				(size 24.765 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -798,7 +833,7 @@
 			)
 			(table_cell "0.0267"
 				(exclude_from_sim no)
-				(at 220.345 51.562 0)
+				(at 246.761 51.562 0)
 				(size 12.954 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -816,7 +851,7 @@
 			)
 			(table_cell "0.05"
 				(exclude_from_sim no)
-				(at 233.299 51.562 0)
+				(at 259.715 51.562 0)
 				(size 12.446 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -835,7 +870,7 @@
 		)
 	)
 	(table
-		(column_count 4)
+		(column_count 5)
 		(border
 			(external yes)
 			(header yes)
@@ -854,7 +889,7 @@
 				(color 255 114 0 1)
 			)
 		)
-		(column_widths 22.606 22.606 22.606 22.606)
+		(column_widths 22.606 16.51 14.859 22.606 13.462)
 		(row_heights 2.794 2.794 2.794 2.794 2.794 2.794 2.794 2.794)
 		(uuid "7aae665b-b158-47e5-9764-b7f4e15cbbed")
 		(cells
@@ -880,7 +915,7 @@
 			(table_cell "Material"
 				(exclude_from_sim no)
 				(at 52.07 43.0648 0)
-				(size 22.606 2.794)
+				(size 16.51 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -898,8 +933,8 @@
 			)
 			(table_cell "Height [mm]"
 				(exclude_from_sim no)
-				(at 74.676 43.0648 0)
-				(size 22.606 2.794)
+				(at 68.58 43.0648 0)
+				(size 14.859 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -917,7 +952,7 @@
 			)
 			(table_cell "Dielectric Constant"
 				(exclude_from_sim no)
-				(at 97.282 43.0648 0)
+				(at 83.439 43.0648 0)
 				(size 22.606 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -934,6 +969,25 @@
 				)
 				(uuid "40a94ee7-7f52-4a4b-b690-72f4131b2815")
 			)
+			(table_cell "Function"
+				(exclude_from_sim no)
+				(at 106.045 43.0648 0)
+				(size 13.462 2.794)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(face "Satoshi Black")
+						(size 1.27 1.27)
+						(color 38 48 67 1)
+					)
+					(justify left top)
+				)
+				(uuid "0a481bac-1c92-43de-a4b5-2eec2ccb1f81")
+			)
 			(table_cell "Top"
 				(exclude_from_sim no)
 				(at 29.464 45.8588 0)
@@ -941,7 +995,8 @@
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
-					(type none)
+					(type color)
+					(color 204 102 0 1)
 				)
 				(effects
 					(font
@@ -955,7 +1010,7 @@
 			(table_cell "Cu"
 				(exclude_from_sim no)
 				(at 52.07 45.8588 0)
-				(size 22.606 2.794)
+				(size 16.51 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -972,8 +1027,8 @@
 			)
 			(table_cell "0.035"
 				(exclude_from_sim no)
-				(at 74.676 45.8588 0)
-				(size 22.606 2.794)
+				(at 68.58 45.8588 0)
+				(size 14.859 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -990,7 +1045,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 97.282 45.8588 0)
+				(at 83.439 45.8588 0)
 				(size 22.606 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1006,6 +1061,25 @@
 				)
 				(uuid "05943a53-1a51-4c42-a2fe-dbf7a7b6d79b")
 			)
+			(table_cell "Signal"
+				(exclude_from_sim no)
+				(at 106.045 45.8588 0)
+				(size 13.462 2.794)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 204 102 0 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 38 48 67 1)
+					)
+					(justify left top)
+				)
+				(uuid "7cc41767-2d93-4d7b-bcac-3444f4d599c4")
+			)
 			(table_cell "Dielectric"
 				(exclude_from_sim no)
 				(at 29.464 48.6528 0)
@@ -1013,7 +1087,8 @@
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
-					(type none)
+					(type color)
+					(color 0 132 0 1)
 				)
 				(effects
 					(font
@@ -1027,7 +1102,7 @@
 			(table_cell "PrePreg"
 				(exclude_from_sim no)
 				(at 52.07 48.6528 0)
-				(size 22.606 2.794)
+				(size 16.51 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1044,8 +1119,8 @@
 			)
 			(table_cell "0.2104"
 				(exclude_from_sim no)
-				(at 74.676 48.6528 0)
-				(size 22.606 2.794)
+				(at 68.58 48.6528 0)
+				(size 14.859 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1062,7 +1137,7 @@
 			)
 			(table_cell "4.4"
 				(exclude_from_sim no)
-				(at 97.282 48.6528 0)
+				(at 83.439 48.6528 0)
 				(size 22.606 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1078,6 +1153,25 @@
 				)
 				(uuid "5a94e805-8761-49c8-b3f1-3cec44b94ffd")
 			)
+			(table_cell "Dielectric"
+				(exclude_from_sim no)
+				(at 106.045 48.6528 0)
+				(size 13.462 2.794)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 0 132 0 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 38 48 67 1)
+					)
+					(justify left top)
+				)
+				(uuid "d99a776b-4ed1-42b6-a692-42b8366a17a7")
+			)
 			(table_cell "Inner.2"
 				(exclude_from_sim no)
 				(at 29.464 51.4468 0)
@@ -1085,7 +1179,8 @@
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
-					(type none)
+					(type color)
+					(color 204 102 0 1)
 				)
 				(effects
 					(font
@@ -1099,7 +1194,7 @@
 			(table_cell "Cu"
 				(exclude_from_sim no)
 				(at 52.07 51.4468 0)
-				(size 22.606 2.794)
+				(size 16.51 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1116,8 +1211,8 @@
 			)
 			(table_cell "0.015"
 				(exclude_from_sim no)
-				(at 74.676 51.4468 0)
-				(size 22.606 2.794)
+				(at 68.58 51.4468 0)
+				(size 14.859 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1134,7 +1229,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 97.282 51.4468 0)
+				(at 83.439 51.4468 0)
 				(size 22.606 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1150,6 +1245,25 @@
 				)
 				(uuid "93265909-edb8-49a2-bd08-6d859a1b1e45")
 			)
+			(table_cell "Empty"
+				(exclude_from_sim no)
+				(at 106.045 51.4468 0)
+				(size 13.462 2.794)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 0 0 0 0)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 38 48 67 1)
+					)
+					(justify left top)
+				)
+				(uuid "3adf26d9-120d-4cc4-9b8e-f96d7cc44189")
+			)
 			(table_cell "Dielectric"
 				(exclude_from_sim no)
 				(at 29.464 54.2408 0)
@@ -1157,7 +1271,8 @@
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
-					(type none)
+					(type color)
+					(color 0 194 0 1)
 				)
 				(effects
 					(font
@@ -1171,7 +1286,7 @@
 			(table_cell "Core"
 				(exclude_from_sim no)
 				(at 52.07 54.2408 0)
-				(size 22.606 2.794)
+				(size 16.51 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1188,8 +1303,8 @@
 			)
 			(table_cell "1.065"
 				(exclude_from_sim no)
-				(at 74.676 54.2408 0)
-				(size 22.606 2.794)
+				(at 68.58 54.2408 0)
+				(size 14.859 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1206,7 +1321,7 @@
 			)
 			(table_cell "4.6"
 				(exclude_from_sim no)
-				(at 97.282 54.2408 0)
+				(at 83.439 54.2408 0)
 				(size 22.606 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1222,6 +1337,25 @@
 				)
 				(uuid "9694a994-48d0-4c18-ac15-c6ac341c9f2e")
 			)
+			(table_cell "Dielectric"
+				(exclude_from_sim no)
+				(at 106.045 54.2408 0)
+				(size 13.462 2.794)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 0 194 0 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 38 48 67 1)
+					)
+					(justify left top)
+				)
+				(uuid "dc26fbce-876e-41ad-b296-3c3c66c1821e")
+			)
 			(table_cell "Inner.3"
 				(exclude_from_sim no)
 				(at 29.464 57.0348 0)
@@ -1229,7 +1363,8 @@
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
-					(type none)
+					(type color)
+					(color 204 102 0 1)
 				)
 				(effects
 					(font
@@ -1243,7 +1378,7 @@
 			(table_cell "Cu"
 				(exclude_from_sim no)
 				(at 52.07 57.0348 0)
-				(size 22.606 2.794)
+				(size 16.51 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1260,8 +1395,8 @@
 			)
 			(table_cell "0.015"
 				(exclude_from_sim no)
-				(at 74.676 57.0348 0)
-				(size 22.606 2.794)
+				(at 68.58 57.0348 0)
+				(size 14.859 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1278,7 +1413,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 97.282 57.0348 0)
+				(at 83.439 57.0348 0)
 				(size 22.606 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1294,6 +1429,25 @@
 				)
 				(uuid "bb202443-b24d-4fa8-b396-eef0ee4503ed")
 			)
+			(table_cell "Return path"
+				(exclude_from_sim no)
+				(at 106.045 57.0348 0)
+				(size 13.462 2.794)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 204 102 0 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 38 48 67 1)
+					)
+					(justify left top)
+				)
+				(uuid "6e25b007-5611-41a2-bd57-03a6d660b32b")
+			)
 			(table_cell "Dielectric"
 				(exclude_from_sim no)
 				(at 29.464 59.8288 0)
@@ -1301,7 +1455,8 @@
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
-					(type none)
+					(type color)
+					(color 0 132 0 1)
 				)
 				(effects
 					(font
@@ -1315,7 +1470,7 @@
 			(table_cell "PrePreg"
 				(exclude_from_sim no)
 				(at 52.07 59.8288 0)
-				(size 22.606 2.794)
+				(size 16.51 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1332,8 +1487,8 @@
 			)
 			(table_cell "0.2104"
 				(exclude_from_sim no)
-				(at 74.676 59.8288 0)
-				(size 22.606 2.794)
+				(at 68.58 59.8288 0)
+				(size 14.859 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1350,7 +1505,7 @@
 			)
 			(table_cell "4.4"
 				(exclude_from_sim no)
-				(at 97.282 59.8288 0)
+				(at 83.439 59.8288 0)
 				(size 22.606 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1366,6 +1521,25 @@
 				)
 				(uuid "0f8c436d-fc2d-4a92-842e-192058522cdd")
 			)
+			(table_cell "Dielectric"
+				(exclude_from_sim no)
+				(at 106.045 59.8288 0)
+				(size 13.462 2.794)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 0 132 0 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 38 48 67 1)
+					)
+					(justify left top)
+				)
+				(uuid "240dbe0b-d886-43d3-874e-05aab5aa1341")
+			)
 			(table_cell "Bottom"
 				(exclude_from_sim no)
 				(at 29.464 62.6228 0)
@@ -1373,7 +1547,8 @@
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
-					(type none)
+					(type color)
+					(color 204 102 0 1)
 				)
 				(effects
 					(font
@@ -1387,7 +1562,7 @@
 			(table_cell "Cu"
 				(exclude_from_sim no)
 				(at 52.07 62.6228 0)
-				(size 22.606 2.794)
+				(size 16.51 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1404,8 +1579,8 @@
 			)
 			(table_cell "0.035"
 				(exclude_from_sim no)
-				(at 74.676 62.6228 0)
-				(size 22.606 2.794)
+				(at 68.58 62.6228 0)
+				(size 14.859 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
 				(fill
@@ -1422,7 +1597,7 @@
 			)
 			(table_cell ""
 				(exclude_from_sim no)
-				(at 97.282 62.6228 0)
+				(at 83.439 62.6228 0)
 				(size 22.606 2.794)
 				(margins 0.9525 0.9525 0.9525 0.9525)
 				(span 1 1)
@@ -1437,6 +1612,25 @@
 					(justify left top)
 				)
 				(uuid "7626fbfb-459f-4873-9931-b184974c18c4")
+			)
+			(table_cell "-"
+				(exclude_from_sim no)
+				(at 106.045 62.6228 0)
+				(size 13.462 2.794)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type color)
+					(color 204 102 0 1)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(color 38 48 67 1)
+					)
+					(justify left top)
+				)
+				(uuid "d62dbc32-2d40-43fe-98ca-81a6abfa784d")
 			)
 		)
 	)

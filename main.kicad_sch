@@ -1954,7 +1954,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 66.04) (xy 55.88 67.31)
+			(xy 60.96 85.09) (xy 60.96 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2369,6 +2369,32 @@
 			(justify left bottom)
 		)
 		(uuid "7ac96fc7-fc7a-4a9d-919e-d001ead787cd")
+	)
+	(label "THR"
+		(at 246.38 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify bottom)
+		)
+		(uuid "a01d0043-c115-4ec9-999c-d72621a6d18a")
+		(property "Net Class" "Z-CTRL"
+			(at 246.38 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
 	)
 	(label "D2"
 		(at 163.83 125.73 0)
@@ -3272,7 +3298,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 55.88 67.31 0)
+		(at 60.96 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3282,7 +3308,7 @@
 		(dnp no)
 		(uuid "2b557911-8c16-4631-8d62-8ba475ea8c76")
 		(property "Reference" "#PWR026"
-			(at 55.88 73.66 0)
+			(at 60.96 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3293,7 +3319,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 71.12 0)
+			(at 60.96 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3303,7 +3329,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 67.31 0)
+			(at 60.96 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3314,7 +3340,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 67.31 0)
+			(at 60.96 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3325,7 +3351,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 55.88 67.31 0)
+			(at 60.96 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6432,7 +6458,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 55.88 66.04 0)
+		(at 60.96 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6443,7 +6469,7 @@
 		(fields_autoplaced yes)
 		(uuid "c1e870a4-9d20-4619-a97c-8fb385c64fd8")
 		(property "Reference" "#FLG01"
-			(at 55.88 64.135 0)
+			(at 60.96 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6454,7 +6480,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 55.88 60.96 0)
+			(at 60.96 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6464,7 +6490,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 66.04 0)
+			(at 60.96 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6475,7 +6501,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 66.04 0)
+			(at 60.96 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6486,7 +6512,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 55.88 66.04 0)
+			(at 60.96 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

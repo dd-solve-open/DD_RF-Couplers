@@ -621,6 +621,9 @@
     "netclass_assignments": {
       "/Couplers scheme/CAL": [
         "Z-CTRL"
+      ],
+      "/Couplers scheme/THR": [
+        "Z-CTRL"
       ]
     },
     "netclass_patterns": [
@@ -675,6 +678,14 @@
       {
         "netclass": "Z-CTRL",
         "pattern": "/Couplers scheme/D4"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/CAL"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/THR"
       }
     ]
   },
@@ -682,7 +693,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Fabrication_Outputs/GBR/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -942,7 +953,7 @@
         "uuid": "c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b"
       }
     ],
-    "used_designators": "H13-16,txt9,txt12,txt23-36,Graphics5-6,FID10-12,#PWR36",
+    "used_designators": "Logo3-4,txt37-40,Graphics7-10",
     "variants": []
   },
   "sheets": [
@@ -980,7 +991,7 @@
     ]
   ],
   "text_variables": {
-    "BOARD": "RF-Couplers",
+    "BOARD": "Couplers",
     "BOARD1": "Lange 6dB",
     "BOARD2": "Lange 10dB",
     "BOARD3": "DiffP 10dB",
@@ -998,7 +1009,6 @@
     "LAYER_3": "User.Comments",
     "LAYER_4": "F.Courtyard",
     "LAYER_5": "B.Courtyard",
-    "MANUFACTURER CODE": "JLCJLCJLCJLC",
     "NOTES_A": "-",
     "NOTES_B": "-",
     "NOTES_C": "-",
