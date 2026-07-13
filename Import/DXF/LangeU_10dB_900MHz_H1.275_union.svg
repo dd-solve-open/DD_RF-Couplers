@@ -23,15 +23,16 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="3.9106099"
-     inkscape:cx="107.14441"
-     inkscape:cy="114.68799"
+     inkscape:zoom="4"
+     inkscape:cx="-3.75"
+     inkscape:cy="80.875"
      inkscape:window-width="2560"
      inkscape:window-height="1369"
      inkscape:window-x="2552"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1" />
+     inkscape:current-layer="layer1"
+     showgrid="false" />
   <defs
      id="defs1" />
   <g
@@ -39,8 +40,12 @@
      inkscape:groupmode="layer"
      id="layer1">
     <path
-       id="rect1"
-       style="stroke-width:0.252719;paint-order:stroke fill markers"
-       d="M 2.7750244 0.16019694 L 2.7750244 2.5001058 L 4.2550374 2.5001058 L 4.2550374 47.499943 L 2.7750244 47.499943 L 2.7750244 49.839852 L 7.775236 49.839852 L 7.775236 47.499943 L 7.775236 2.5001058 L 7.775236 0.16019694 L 2.7750244 0.16019694 z M 8.7849935 0.16019694 L 8.7849935 2.5001058 L 8.7849935 47.499943 L 8.7849935 49.839852 L 13.785205 49.839852 L 13.785205 47.499943 L 9.2852214 47.499943 L 9.2852214 2.5001058 L 13.785205 2.5001058 L 13.785205 0.16019694 L 8.7849935 0.16019694 z M 4.7547485 2.5001058 L 7.2750081 2.5001058 L 7.2750081 47.499943 L 4.7547485 47.499943 L 4.7547485 2.5001058 z M 5.7650228 3.5098633 L 5.7650228 46.490186 L 6.2652507 46.490186 L 6.2652507 3.5098633 L 5.7650228 3.5098633 z " />
+       d="M 5.8249674,3.4850586 V 46.520158 H 6.3251953 V 3.4850586 Z"
+       style="stroke-width:0.247139;paint-order:stroke fill markers"
+       id="path2" />
+    <path
+       d="M 2.8049967,0.16019694 V 2.5001058 H 4.3449544 V 47.499943 H 2.8049967 v 2.339909 H 7.8052083 V 47.499943 2.5001058 0.16019694 Z m 5.9799968,0 V 2.5001058 47.499943 49.839852 H 13.785205 V 47.499943 H 9.2852214 V 2.5001058 H 13.785205 V 0.16019694 Z M 4.8451823,2.5001058 H 7.3049805 V 47.499943 H 4.8451823 Z"
+       style="stroke-width:0.608966;paint-order:stroke fill markers"
+       id="path1" />
   </g>
 </svg>

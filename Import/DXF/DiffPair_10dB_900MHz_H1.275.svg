@@ -23,9 +23,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="3.9106099"
-     inkscape:cx="8.1828668"
-     inkscape:cy="135.40087"
+     inkscape:zoom="8"
+     inkscape:cx="26.125"
+     inkscape:cy="0.4375"
      inkscape:window-width="2560"
      inkscape:window-height="1369"
      inkscape:window-x="2552"
@@ -43,30 +43,30 @@
        id="rect1"
        width="1.98"
        height="45"
-       x="5.3900003"
+       x="5.395"
        y="2.5" />
     <rect
        style="fill:#000000;stroke-width:0.502904;paint-order:stroke fill markers"
        id="rect1-8-1"
        width="1.98"
        height="45"
-       x="7.6300001"
+       x="7.625"
        y="2.5" />
     <path
        id="rect2"
        style="stroke-width:0.608966;paint-order:stroke fill markers"
-       d="M 2.3698812 0.16019694 L 2.3698812 2.5001058 L 7.3700928 2.5001058 L 5.0301839 0.16019694 L 2.3698812 0.16019694 z " />
+       d="M 2.3747884,0.16009114 V 2.5 H 7.375 L 5.0350911,0.16009114 Z" />
     <path
        id="rect2-8"
        style="stroke-width:0.608966;paint-order:stroke fill markers"
-       d="M 12.630212,0.1600911 V 2.5 H 7.6300001 L 9.969909,0.1600911 Z" />
+       d="M 12.625212,0.1600911 V 2.5 H 7.625 L 9.9649089,0.1600911 Z" />
     <path
        id="rect2-1"
        style="stroke-width:0.608966;paint-order:stroke fill markers"
-       d="M 2.3698812,49.839803 V 47.499894 H 7.3700928 L 5.0301839,49.839803 Z" />
+       d="M 2.3747884,49.839909 V 47.5 H 7.375 l -2.3399089,2.339909 z" />
     <path
        id="rect2-8-7"
        style="stroke-width:0.608966;paint-order:stroke fill markers"
-       d="M 12.630212,49.839909 V 47.5 H 7.6300001 l 2.3399089,2.339909 z" />
+       d="M 12.625212,49.839909 V 47.5 H 7.625 l 2.3399089,2.339909 z" />
   </g>
 </svg>

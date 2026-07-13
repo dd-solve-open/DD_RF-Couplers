@@ -27,7 +27,7 @@
 	)
 	(text_box "Differential Pair 10 dB"
 		(exclude_from_sim no)
-		(at 182.372 78.74 0)
+		(at 150.876 85.598 0)
 		(size 22.606 21.844)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -49,7 +49,7 @@
 	)
 	(text_box "Lange\n10 dB"
 		(exclude_from_sim no)
-		(at 147.828 78.74 0)
+		(at 116.332 85.598 0)
 		(size 22.606 21.844)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -71,7 +71,7 @@
 	)
 	(text_box "Calibration"
 		(exclude_from_sim no)
-		(at 215.9 78.74 0)
+		(at 184.404 85.598 0)
 		(size 22.606 21.844)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -93,7 +93,7 @@
 	)
 	(text_box "Lange \n6 dB"
 		(exclude_from_sim no)
-		(at 113.03 78.486 0)
+		(at 81.534 85.344 0)
 		(size 22.606 21.844)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke

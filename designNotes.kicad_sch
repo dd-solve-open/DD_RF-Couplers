@@ -1737,7 +1737,7 @@
 		)
 		(uuid "46434f01-7439-4e3f-bd8b-b4694f960636")
 	)
-	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er =4.57, w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 69.37 Ohm, Z_{0} = 36.04 Ohm -> w = 1.98 mm (1.98 + ${CU_CUT}), s = 0.26 mm (0.26 - ${CU_CUT})\n\n\n"
+	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er =4.57, w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 69.37 Ohm, Z_{0} = 36.04 Ohm -> w = 1.98 mm (1.98 + ${CU_CUT}), s = 0.25 mm (0.25 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
 		(at 29.21 118.872 0)
 		(size 90.424 10.5292)
@@ -1759,7 +1759,7 @@
 		)
 		(uuid "4cda558e-d464-4acc-99cc-a70146f9b40e")
 	)
-	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er = 4.57 --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 123.78 Ohm, Z_{o} = 79.85 Ohm -> w = 0.50 mm (0.50 + ${CU_CUT}), s = 1.01 mm (1.01 - ${CU_CUT})\n\n\n"
+	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er = 4.57 --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 123.78 Ohm, Z_{o} = 79.85 Ohm -> w = 0.50 mm (0.50 + ${CU_CUT}), s = 0.98 mm (0.98 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
 		(at 29.21 104.14 0)
 		(size 90.424 10.5292)
@@ -1781,7 +1781,7 @@
 		)
 		(uuid "5afe7c4f-083f-43c9-ad16-d2b8ba15a7e5")
 	)
-	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 6 dB -> Z_{e} = 142.67 Ohm, Z_{o} = 67.88 Ohm -> w = 0.45 mm (0.45 + ${CU_CUT}), s = 0.47 mm (0.47 - ${CU_CUT})\n\n\n"
+	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 6 dB -> Z_{e} = 142.67 Ohm, Z_{o} = 67.88 Ohm -> w = 0.45 mm (0.45 + ${CU_CUT}), s = 0.45 mm (0.45 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
 		(at 29.21 90.17 0)
 		(size 90.424 10.5292)
