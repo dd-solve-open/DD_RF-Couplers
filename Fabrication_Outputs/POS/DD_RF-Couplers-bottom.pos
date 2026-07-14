@@ -1,0 +1,14 @@
+### Footprint positions - created on 2026-07-14T11:24:04 ###
+### Printed by KiCad version 10.0.0
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref       Val                                         Package                PosX       PosY       Rot  Side
+Graphics3   https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     148.5000   -52.5000  180.0000  bottom
+Graphics4   https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     148.5000   -79.5000  180.0000  bottom
+Graphics7   ~                                           White_Box          118.5000  -132.0000  -90.0000  bottom
+Graphics8   ~                                           White_Box          118.5000  -105.5000  -90.0000  bottom
+Graphics9   ~                                           White_Box          118.5000   -79.0000  -90.0000  bottom
+Graphics10  ~                                           White_Box          118.4900   -52.5000  -90.0000  bottom
+Graphics11  https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     148.5000  -105.5000  180.0000  bottom
+Graphics12  https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     148.5000  -132.0000  180.0000  bottom
+## End

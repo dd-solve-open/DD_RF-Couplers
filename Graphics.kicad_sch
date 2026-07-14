@@ -482,12 +482,12 @@
 		)
 		(symbol "D+D Solve Labs Labels:white_box"
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Graphics"
-				(at 0 1.778 0)
+			(property "Reference" "Graphics7"
+				(at 0 5.0496 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -540,7 +540,7 @@
 				)
 			)
 			(property "Layer" "Top - Bottom"
-				(at 0 -1.778 0)
+				(at 0 2.4452 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2428,14 +2428,14 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f41859f-dc7b-41fd-ac4a-1098bb6b91a9")
 		(property "Reference" "Graphics9"
-			(at 139.7 88.9304 0)
+			(at 139.7 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2488,7 +2488,7 @@
 			)
 		)
 		(property "Layer" "Top - Bottom"
-			(at 139.7 91.5348 0)
+			(at 139.7 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2509,7 +2509,7 @@
 	)
 	(symbol
 		(lib_id "D+D Solve Labs Labels:QR-Code")
-		(at 156.21 120.65 0)
+		(at 156.21 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2519,7 +2519,7 @@
 		(dnp no)
 		(uuid "31df1aea-3f29-4e9a-84b9-4a56b2bd05e2")
 		(property "Reference" "Graphics12"
-			(at 156.464 116.586 0)
+			(at 156.464 115.316 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2530,7 +2530,7 @@
 			)
 		)
 		(property "Value" "https://github.com/dd-solve/DD_RF-Couplers"
-			(at 151.384 116.078 0)
+			(at 151.384 114.808 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2541,7 +2541,7 @@
 			)
 		)
 		(property "Footprint" "RF-Couplers:QR_Code_Github"
-			(at 164.592 121.92 0)
+			(at 164.592 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2552,7 +2552,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 164.592 121.92 0)
+			(at 164.592 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2563,7 +2563,7 @@
 			)
 		)
 		(property "Description" "QR-Code for links & info"
-			(at 156.21 124.714 0)
+			(at 156.21 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2574,7 +2574,7 @@
 			)
 		)
 		(property "Layer" "Top"
-			(at 162.56 120.65 0)
+			(at 162.56 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2585,7 +2585,7 @@
 			)
 		)
 		(property "Link" ""
-			(at 156.21 120.65 0)
+			(at 156.21 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2595,7 +2595,7 @@
 			)
 		)
 		(property "Manufacturer Number" ""
-			(at 156.21 120.65 0)
+			(at 156.21 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2606,7 +2606,7 @@
 			)
 		)
 		(property "Supplier Part Number" ""
-			(at 156.21 120.65 0)
+			(at 156.21 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2992,14 +2992,14 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4306efb4-d078-4c60-976f-4c6fc17a258e")
 		(property "Reference" "Graphics7"
-			(at 139.7 36.8604 0)
+			(at 139.7 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3052,7 +3052,7 @@
 			)
 		)
 		(property "Layer" "Top - Bottom"
-			(at 139.7 39.4648 0)
+			(at 139.7 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7135,14 +7135,14 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2b65311-eeee-4a5c-95d6-ed71f4493077")
 		(property "Reference" "Graphics8"
-			(at 139.7 63.5304 0)
+			(at 139.7 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7195,7 +7195,7 @@
 			)
 		)
 		(property "Layer" "Top - Bottom"
-			(at 139.7 66.1348 0)
+			(at 139.7 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7459,14 +7459,14 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fafcd391-c519-4172-8dd9-5dddfee53156")
 		(property "Reference" "Graphics10"
-			(at 139.7 114.3304 0)
+			(at 139.7 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7519,7 +7519,7 @@
 			)
 		)
 		(property "Layer" "Top - Bottom"
-			(at 139.7 116.9348 0)
+			(at 139.7 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

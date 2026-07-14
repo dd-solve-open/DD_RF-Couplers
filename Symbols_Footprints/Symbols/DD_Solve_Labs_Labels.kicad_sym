@@ -913,12 +913,12 @@
 	)
 	(symbol "white_box"
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "Graphics"
-			(at 0 1.778 0)
+		(property "Reference" "Graphics7"
+			(at 0 5.0496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -971,7 +971,7 @@
 			)
 		)
 		(property "Layer" "Top - Bottom"
-			(at 0 -1.778 0)
+			(at 0 2.4452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
