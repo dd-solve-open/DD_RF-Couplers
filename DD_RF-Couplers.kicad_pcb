@@ -47830,6 +47830,24 @@
 		(uuid "0671da1b-6413-4342-9d2d-5d2e6dbb8782")
 	)
 	(via
+		(at 176.035 131.9805)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "071acba4-d5fb-452c-8da1-29cd3eed917f")
+	)
+	(via
+		(at 120.965 138.0445)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "07645652-61fe-4011-b6f2-8ecc49d811c7")
+	)
+	(via
 		(at 139.225 69.475)
 		(size 0.8)
 		(drill 0.4)
@@ -48556,6 +48574,15 @@
 		(uuid "289d895a-cfbb-4daa-b507-588aada95b24")
 	)
 	(via
+		(at 176.035 138.0055)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "28b31482-c3fb-450b-9e6e-1d80f3ca984d")
+	)
+	(via
 		(at 117.35 83.5205)
 		(size 0.8)
 		(drill 0.4)
@@ -48905,6 +48932,15 @@
 		(uuid "397ac821-1457-446f-836d-7cd1aab87d1f")
 	)
 	(via
+		(at 119.64 136.54)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "39b07921-1fef-491a-b391-6115538de78d")
+	)
+	(via
 		(at 170.695 116.275)
 		(size 0.8)
 		(drill 0.4)
@@ -49063,6 +49099,15 @@
 		(uuid "44063907-e743-4217-9420-de72699cad05")
 	)
 	(via
+		(at 176.035 128.968)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "443b3664-2592-455b-9802-dafff4d0d1b7")
+	)
+	(via
 		(at 137.9 120)
 		(size 0.8)
 		(drill 0.4)
@@ -49130,6 +49175,15 @@
 		(free yes)
 		(net "GND")
 		(uuid "46f2bd78-a17a-448a-b928-6f465c345055")
+	)
+	(via
+		(at 120.965 125.9945)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "47fbd8cc-24ce-4e19-b426-fee68e6f1e04")
 	)
 	(via
 		(at 137.9 124.95)
@@ -49651,6 +49705,15 @@
 		(uuid "62b5ffff-5142-4026-8e88-e0c9a331f817")
 	)
 	(via
+		(at 119.64 133.527)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "6389b77f-3229-4170-a471-7c184b8f98ea")
+	)
+	(via
 		(at 147.035 133.275)
 		(size 0.8)
 		(drill 0.4)
@@ -50151,6 +50214,15 @@
 		(uuid "7cd7497e-6a01-491c-b50e-8baacaeeeb31")
 	)
 	(via
+		(at 180.975 125.975)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "7ce14cd4-a4cb-4581-8394-3c23d0b23e34")
+	)
+	(via
 		(at 173.645 113.725)
 		(size 0.8)
 		(drill 0.4)
@@ -50330,15 +50402,6 @@
 		(uuid "80dc2cea-dc1e-4a31-92fb-e2d134b1f8f3")
 	)
 	(via
-		(at 180.975 125.975)
-		(size 0.8)
-		(drill 0.4)
-		(layers "F.Cu" "B.Cu")
-		(free yes)
-		(net "GND")
-		(uuid "820e53ee-800f-4a59-aaa6-34bcd154fb6e")
-	)
-	(via
 		(at 143.2 45.45)
 		(size 0.8)
 		(drill 0.4)
@@ -50465,6 +50528,15 @@
 		(uuid "8ac18787-df82-4e5c-822d-17bf0f1f99b9")
 	)
 	(via
+		(at 177.36 136.501)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "8ac4de10-0794-4f4a-836d-f5e40ea5eb3b")
+	)
+	(via
 		(at 179.65 47.9815)
 		(size 0.8)
 		(drill 0.4)
@@ -50569,6 +50641,15 @@
 		(uuid "90cf5a07-ef77-48a1-beb3-2496ed13aa83")
 	)
 	(via
+		(at 177.36 133.488)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "912d88b6-8b22-4419-9681-d36496715b83")
+	)
+	(via
 		(at 146.33 132)
 		(size 0.8)
 		(drill 0.4)
@@ -50663,6 +50744,15 @@
 		(free yes)
 		(net "GND")
 		(uuid "969a0536-c577-4749-bf80-7fd46da8de88")
+	)
+	(via
+		(at 119.64 127.501)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "96af47af-8d3a-43d7-b745-ec3a26aac0b5")
 	)
 	(via
 		(at 126.305 113.75)
@@ -51088,6 +51178,15 @@
 		(free yes)
 		(net "GND")
 		(uuid "add80f74-1659-42eb-b6a4-299ec8c65caf")
+	)
+	(via
+		(at 120.965 132.0195)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "ae1d05a5-7cb1-4bfb-a818-a6676205c9fe")
 	)
 	(via
 		(at 169.955 129.84)
@@ -51744,6 +51843,24 @@
 		(uuid "ca760311-0a86-44ea-bbb7-fdaf1e76a017")
 	)
 	(via
+		(at 176.035 125.9555)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "ca93e252-d157-4621-ac16-d50a9237b872")
+	)
+	(via
+		(at 120.965 135.032)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "cb574950-8ca2-41f3-a834-00eb89dfe3ca")
+	)
+	(via
 		(at 169 99.43)
 		(size 0.8)
 		(drill 0.4)
@@ -51777,6 +51894,15 @@
 		(free yes)
 		(net "GND")
 		(uuid "ccfc06e1-3eea-42a2-a0e5-71d20db2c43c")
+	)
+	(via
+		(at 176.035 134.993)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "ce09687d-ce50-42ac-907e-e1f74e0c0b6e")
 	)
 	(via
 		(at 129.95 45.45)
@@ -51845,6 +51971,15 @@
 		(free yes)
 		(net "GND")
 		(uuid "ceed68fe-7587-4b8d-9596-df98eb0a469f")
+	)
+	(via
+		(at 119.64 130.514)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "cf820e93-63ae-4d60-8da6-41b986931f2f")
 	)
 	(via
 		(at 164.5 139.05)
@@ -52023,6 +52158,15 @@
 		(uuid "ddfda477-6499-43df-a662-6063018d6117")
 	)
 	(via
+		(at 120.965 129.007)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "de437792-f8b8-44fd-9906-585717e6f95f")
+	)
+	(via
 		(at 161.75 67)
 		(size 0.8)
 		(drill 0.4)
@@ -52191,6 +52335,15 @@
 		(free yes)
 		(net "GND")
 		(uuid "e3f39b5b-85f5-4a5b-b7a1-fbb5a4106fe7")
+	)
+	(via
+		(at 177.36 130.475)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "e3f7144e-c4ca-4a4f-ba11-28900ad606f2")
 	)
 	(via
 		(at 149.965 133.275)
@@ -52740,6 +52893,15 @@
 		(free yes)
 		(net "GND")
 		(uuid "faf71c7f-612f-4b19-8c87-fe68c6f679a0")
+	)
+	(via
+		(at 177.36 127.462)
+		(size 0.8)
+		(drill 0.4)
+		(layers "F.Cu" "B.Cu")
+		(free yes)
+		(net "GND")
+		(uuid "fb2e2bd8-8271-4dc2-bb35-03168599612f")
 	)
 	(via
 		(at 136.575 69.475)
@@ -55187,6 +55349,15 @@
 			(pts
 				(xy 177.63 106.22) (xy 179.43 106.22) (xy 179.43 107.59) (xy 177.63 107.59)
 			)
+		)
+	)
+	(group ""
+		(uuid "272c5b4f-789e-4ae1-9d38-7c168e2aa90d")
+		(members "07645652-61fe-4011-b6f2-8ecc49d811c7" "39b07921-1fef-491a-b391-6115538de78d"
+			"47fbd8cc-24ce-4e19-b426-fee68e6f1e04" "6389b77f-3229-4170-a471-7c184b8f98ea"
+			"96af47af-8d3a-43d7-b745-ec3a26aac0b5" "ae1d05a5-7cb1-4bfb-a818-a6676205c9fe"
+			"cb574950-8ca2-41f3-a834-00eb89dfe3ca" "cf820e93-63ae-4d60-8da6-41b986931f2f"
+			"de437792-f8b8-44fd-9906-585717e6f95f"
 		)
 	)
 	(embedded_fonts no)
