@@ -2240,6 +2240,7 @@
 				(effects
 					(font
 						(size 1.27 1.27)
+						(color 38 48 67 1)
 					)
 					(justify top)
 				)
@@ -2310,6 +2311,7 @@
 				(effects
 					(font
 						(size 1.27 1.27)
+						(color 38 48 67 1)
 					)
 					(justify top)
 				)
