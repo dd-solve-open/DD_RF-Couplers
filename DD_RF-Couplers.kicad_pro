@@ -176,14 +176,6 @@
         [
           "copper_edge_clearance|182000000|69500000|e49f62e3-f86a-49b5-b2c8-fe33119f09d6|a782fd8a-4607-4037-a259-35627c85cc5a",
           ""
-        ],
-        [
-          "zones_intersect|148500000|119000000|a654325d-f329-4a0e-a89a-3164013bfbca|1fea94c0-f84d-416e-b321-a8335edef2a4",
-          ""
-        ],
-        [
-          "zones_intersect|148500000|39500000|fdc95062-2069-42f4-b68b-297403d8c23a|5fa9b8ff-4dad-416f-b9a1-eb7b61dbf44f",
-          ""
         ]
       ],
       "meta": {
@@ -320,8 +312,9 @@
       ],
       "track_widths": [
         0.0,
-        0.4,
-        2.37
+        0.41,
+        2.37,
+        2.77
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -744,6 +737,30 @@
     },
     "net_colors": null,
     "netclass_assignments": {
+      "/Calibration/CAL": [
+        "Z-CTRL"
+      ],
+      "/Calibration/CAL1": [
+        "Z-CTRL"
+      ],
+      "/Calibration/CAL2": [
+        "Z-CTRL"
+      ],
+      "/Calibration/CAL3": [
+        "Z-CTRL"
+      ],
+      "/Calibration/THR": [
+        "Z-CTRL"
+      ],
+      "/Calibration/THR1": [
+        "Z-CTRL"
+      ],
+      "/Calibration/THR2": [
+        "Z-CTRL"
+      ],
+      "/Calibration/THR3": [
+        "Z-CTRL"
+      ],
       "/Couplers scheme/CAL": [
         "Z-CTRL"
       ],
@@ -806,11 +823,27 @@
       },
       {
         "netclass": "Z-CTRL",
-        "pattern": "/Couplers scheme/CAL"
+        "pattern": "/Couplers scheme/CAL1"
       },
       {
         "netclass": "Z-CTRL",
-        "pattern": "/Couplers scheme/THR"
+        "pattern": "/Couplers scheme/THR1"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/CAL2"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/CAL3"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/THR2"
+      },
+      {
+        "netclass": "Z-CTRL",
+        "pattern": "/Couplers scheme/THR3"
       }
     ]
   },
@@ -818,7 +851,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Fabrication_Outputs/GBR/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -830,7 +863,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${BOARD}_BOM.csv",
+    "bom_export_filename": "Fabrication_Outputs\\BOM\\DD_RF-Couplers_BOM.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -1078,7 +1111,7 @@
         "uuid": "c0807b1f-cf6b-4123-8d4d-d9de2f7eba0b"
       }
     ],
-    "used_designators": "Logo3-4,txt37-40,Graphics7-12",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -1093,6 +1126,10 @@
     [
       "f16cba7e-1f49-4989-9312-4389a47ae043",
       "Couplers scheme"
+    ],
+    [
+      "9310ef2b-ef60-469d-86c8-15e933019a04",
+      "Calibration"
     ],
     [
       "5582a3aa-03bb-4ca1-9501-8be47962abf1",

@@ -1600,7 +1600,7 @@
 	)
 	(text "Diff Pair - 10 dB - 900 MHz"
 		(exclude_from_sim no)
-		(at 29.464 118.364 0)
+		(at 29.21 142.24 0)
 		(effects
 			(font
 				(face "Satoshi Black")
@@ -1614,7 +1614,7 @@
 	)
 	(text "Lange Unfolded - 10 dB - 900 MHz"
 		(exclude_from_sim no)
-		(at 29.464 103.759 0)
+		(at 29.21 127.635 0)
 		(effects
 			(font
 				(face "Satoshi Black")
@@ -1628,7 +1628,7 @@
 	)
 	(text "Lange - 6 dB - 900 MHz"
 		(exclude_from_sim no)
-		(at 29.464 89.535 0)
+		(at 29.21 113.665 0)
 		(effects
 			(font
 				(face "Satoshi Black")
@@ -1639,6 +1639,20 @@
 			(justify left)
 		)
 		(uuid "5149af6f-94d5-444a-8212-d7d329218a1a")
+	)
+	(text "50 Ohm Line widths"
+		(exclude_from_sim no)
+		(at 29.464 90.17 0)
+		(effects
+			(font
+				(face "Satoshi Black")
+				(size 1.27 1.27)
+				(bold yes)
+				(color 38 48 67 1)
+			)
+			(justify left)
+		)
+		(uuid "59be75b6-a861-4af6-89a1-b78bb2e88987")
 	)
 	(text "Termination Resistors"
 		(exclude_from_sim no)
@@ -1715,6 +1729,28 @@
 		)
 		(uuid "2a6a3e8f-3721-479d-a5a3-dbf74a7c7b98")
 	)
+	(text_box "Z_{0} = 50 Ohm, h = 0.2104, er = 4.4 --> w = 0.38 mm (0.38 + ${CU_CUT}) \n\nZ_{0} = 50 Ohm, h = 0.2104 + 1.065, er = 4.56 --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nZ_{0} = 50 Ohm, h = 0.2104 + 1.065 + 0.2104, er = 4.54 --> w = 2.74 mm (2.74 + ${CU_CUT})\n\n\n\n\n"
+		(exclude_from_sim no)
+		(at 29.21 90.805 0)
+		(size 90.424 19.0636)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 255 114 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 38 48 67 1)
+			)
+			(justify left top)
+		)
+		(uuid "3d5fc0bf-d5f7-412d-a9de-25f53c3ca8f1")
+	)
 	(text_box "L_{via} ~ 1 nH (pad diameter = 0.8 mm, hole diameter = 0.4 mm) >> L_{RES}, L_{Trace}\n\nf_{0} = 900 MHz -> XL = 2pi*f*L_{via} = 5.62 Ohm\n\nX_{C} is parallel to the termination resistor -> there is no influence from all packages\n\nX_{L} is in series therefore modifies the reflection coefficient. \n\nrho = (Z_{L} - Z_{0})/(Z_{L} + Z_{0}) = 5.62 / (55.62) ~ -20 dB "
 		(exclude_from_sim no)
 		(at 156.845 55.626 0)
@@ -1739,7 +1775,7 @@
 	)
 	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er =4.57, w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 69.37 Ohm, Z_{0} = 36.04 Ohm -> w = 1.98 mm (1.98 + ${CU_CUT}), s = 0.25 mm (0.25 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
-		(at 29.21 118.872 0)
+		(at 28.956 142.748 0)
 		(size 90.424 10.5292)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1761,7 +1797,7 @@
 	)
 	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, er = 4.57 --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 10 dB -> Z_{e} = 123.78 Ohm, Z_{o} = 79.85 Ohm -> w = 0.50 mm (0.50 + ${CU_CUT}), s = 0.98 mm (0.98 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
-		(at 29.21 104.14 0)
+		(at 28.956 128.016 0)
 		(size 90.424 10.5292)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1783,7 +1819,7 @@
 	)
 	(text_box "Z_{0} = 50 Ohm, h = 0.2104 + 1.065, --> w = 2.34 mm (2.34 + ${CU_CUT})\n\nk= 6 dB -> Z_{e} = 142.67 Ohm, Z_{o} = 67.88 Ohm -> w = 0.45 mm (0.45 + ${CU_CUT}), s = 0.45 mm (0.45 - ${CU_CUT})\n\n\n"
 		(exclude_from_sim no)
-		(at 29.21 90.17 0)
+		(at 28.956 114.046 0)
 		(size 90.424 10.5292)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke

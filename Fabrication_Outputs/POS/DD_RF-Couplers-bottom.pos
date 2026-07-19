@@ -1,14 +1,20 @@
-### Footprint positions - created on 2026-07-14T11:24:04 ###
+### Footprint positions - created on 2026-07-19T15:21:12 ###
 ### Printed by KiCad version 10.0.0
 ## Unit = mm, Angle = deg.
 ## Side : bottom
 # Ref       Val                                         Package                PosX       PosY       Rot  Side
-Graphics3   https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     148.5000   -52.5000  180.0000  bottom
-Graphics4   https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     148.5000   -79.5000  180.0000  bottom
-Graphics7   ~                                           White_Box          118.5000  -132.0000  -90.0000  bottom
-Graphics8   ~                                           White_Box          118.5000  -105.5000  -90.0000  bottom
-Graphics9   ~                                           White_Box          118.5000   -79.0000  -90.0000  bottom
-Graphics10  ~                                           White_Box          118.4900   -52.5000  -90.0000  bottom
-Graphics11  https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     148.5000  -105.5000  180.0000  bottom
-Graphics12  https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     148.5000  -132.0000  180.0000  bottom
+Graphics3   https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     203.9400   -49.6600  180.0000  bottom
+Graphics4   https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     203.9400   -76.6600  180.0000  bottom
+Graphics7   ~                                           White_Box          173.9400  -129.1600  -90.0000  bottom
+Graphics8   ~                                           White_Box          173.9400  -102.6600  -90.0000  bottom
+Graphics9   ~                                           White_Box          173.9400   -76.1600  -90.0000  bottom
+Graphics10  ~                                           White_Box          173.9300   -49.6600  -90.0000  bottom
+Graphics11  https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     203.9400  -102.6600  180.0000  bottom
+Graphics12  https://github.com/dd-solve/DD_RF-Couplers  QR_Code_Github     203.9400  -129.1600  180.0000  bottom
+txt27       Calibration                                 controlled_text    217.6786  -123.7213  180.0000  bottom
+txt29       2026-07-06                                  controlled_text    217.1964  -125.4593  180.0000  bottom
+txt30       REV_A                                       controlled_text    219.3101  -127.1973  180.0000  bottom
+txt41       h2=1.275_mm                                 controlled_text    217.3271  -131.1959  180.0000  bottom
+txt42       h1=0.21_mm                                  controlled_text    217.6500  -129.5409  180.0000  bottom
+txt43       h3=1.486_mm                                 controlled_text    217.2001  -132.8509  180.0000  bottom
 ## End

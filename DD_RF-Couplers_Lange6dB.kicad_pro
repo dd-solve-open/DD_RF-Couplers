@@ -70,10 +70,6 @@
           ""
         ],
         [
-          "clearance|127220000|79740000|d8b3bc7a-87a9-4896-a981-74556ea36f73|7cf48962-dc47-47f0-9446-ff9bd0211c51",
-          ""
-        ],
-        [
           "clearance|148260000|54300000|46cb1e4c-008b-4f01-96aa-21d018d3ab92|38bb68d9-0e90-4d67-885a-9472aff4ad4a",
           ""
         ],
@@ -86,10 +82,6 @@
           ""
         ],
         [
-          "clearance|169780000|79740000|8bcce9f6-9d74-4677-b44f-5b480a38028c|7cf48962-dc47-47f0-9446-ff9bd0211c51",
-          ""
-        ],
-        [
           "clearance|170305000|51600000|e2809aa2-79e6-448f-abc6-aa7ea3f4b38d|b8f3211b-fc18-4394-84fa-97d137e43738",
           ""
         ],
@@ -98,27 +90,7 @@
           ""
         ],
         [
-          "copper_edge_clearance|115000000|115000000|1a890475-ec4d-4250-a215-ad64b1a0805c|d5e505a0-cc7c-48b4-905b-d73565787e2d",
-          ""
-        ],
-        [
-          "copper_edge_clearance|115000000|122500000|6f8ababb-0803-4e62-a5f4-d8bde5adde99|4675cdb0-74f7-4439-9157-7fba9f05a88f",
-          ""
-        ],
-        [
-          "copper_edge_clearance|115000000|141500000|6f8ababb-0803-4e62-a5f4-d8bde5adde99|808867b0-c624-4211-8b7f-58f1459d545b",
-          ""
-        ],
-        [
           "copper_edge_clearance|115000000|62000000|c7eb8b72-1349-4bf5-a126-2ba8be214f10|36e5cee8-e675-49c1-8d52-e10fed036452",
-          ""
-        ],
-        [
-          "copper_edge_clearance|115000000|88500000|8cd4aaf2-a207-4d23-af64-f6ff2e33e583|f39b83d4-efef-4af2-9923-bbfd6733bbd1",
-          ""
-        ],
-        [
-          "copper_edge_clearance|115000000|96000000|1a890475-ec4d-4250-a215-ad64b1a0805c|6ec4b0a5-631a-4e4d-a78b-c167c02e9c67",
           ""
         ],
         [
@@ -130,10 +102,6 @@
           ""
         ],
         [
-          "copper_edge_clearance|147854367|119363232|b25546fb-9470-4d29-9a31-caff455e9760|5dd2e721-287b-4703-9c5e-483a7d08f797",
-          ""
-        ],
-        [
           "copper_edge_clearance|147854367|39863232|1e9eadae-d1ed-49fa-88df-8f6781274d4d|3033ec3e-07aa-4a0d-8b48-ac9106fe1638",
           ""
         ],
@@ -142,43 +110,11 @@
           ""
         ],
         [
-          "copper_edge_clearance|147854367|92863232|67a4f09a-635f-43c2-89d6-7fbbfd1a9c51|0d56428e-1258-4f9e-90f8-5b1eb142e513",
-          ""
-        ],
-        [
-          "copper_edge_clearance|178500000|118500000|f971b8c5-ec7d-4116-8cc1-3d0c5a9130b5|111292b9-e33a-456f-851a-021cad28126d",
-          ""
-        ],
-        [
-          "copper_edge_clearance|178500000|119000000|b25546fb-9470-4d29-9a31-caff455e9760|ef335f45-2301-4e95-98fc-82edac06b825",
-          ""
-        ],
-        [
-          "copper_edge_clearance|178500000|145000000|8f914ba9-d3cb-47fa-ae6c-eb09262be86c|8054803e-48e8-47b2-8c38-823e7fdf8014",
-          ""
-        ],
-        [
           "copper_edge_clearance|178500000|39500000|1e9eadae-d1ed-49fa-88df-8f6781274d4d|fab2c0b3-8636-4a60-b03c-4c63d3169ed4",
           ""
         ],
         [
           "copper_edge_clearance|178500000|65500000|cae24764-6080-4db8-bc78-45c16134a488|b5e4d38b-879d-4b49-b0d2-fda181fa3ab8",
-          ""
-        ],
-        [
-          "copper_edge_clearance|178500000|92000000|dc0b0327-ad84-40a8-b835-4810ac46a51d|471c2986-90a4-455e-bc0f-ee2a5ccd4683",
-          ""
-        ],
-        [
-          "copper_edge_clearance|178500000|92500000|67a4f09a-635f-43c2-89d6-7fbbfd1a9c51|0dd4e6cd-267e-48e6-af14-ed0d0a117ff5",
-          ""
-        ],
-        [
-          "copper_edge_clearance|182000000|69500000|e49f62e3-f86a-49b5-b2c8-fe33119f09d6|a782fd8a-4607-4037-a259-35627c85cc5a",
-          ""
-        ],
-        [
-          "zones_intersect|148500000|119000000|a654325d-f329-4a0e-a89a-3164013bfbca|1fea94c0-f84d-416e-b321-a8335edef2a4",
           ""
         ],
         [
@@ -624,7 +560,7 @@
     ]
   },
   "meta": {
-    "filename": "DD_RF-Couplers.kicad_pro",
+    "filename": "DD_RF-Couplers_Lange6dB.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -818,7 +754,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Fabrication_Outputs/CAD/DXF/",
       "specctra_dsn": "",
       "vrml": ""
     },
