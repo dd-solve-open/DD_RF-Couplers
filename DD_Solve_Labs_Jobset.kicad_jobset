@@ -382,7 +382,7 @@
         "output_filename": "",
         "pdf_gen_mode": "one-page-per-layer-one-file",
         "pdf_metadata": true,
-        "plot_drawing_sheet": false,
+        "plot_drawing_sheet": true,
         "plot_footprint_values": true,
         "plot_pad_numbers": false,
         "plot_ref_des": true,
