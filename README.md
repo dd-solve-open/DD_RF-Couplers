@@ -35,17 +35,19 @@ As a consequence, the design of the line impedance must be consistent with these
 | B.Cu      | Signal            | 0.035          |
 
 ___
-### **50 Ohm Line**
+### **50 Ohm Line widths**
+
+The couplers are designed for a dielectric height euqal to 1.275 mm. Within this project, a calibration board is designed as well, for all available height combinations as well as the 50 Ohm line widths.
 
 <img src="readme_images/50_Ohm_kicad.png" alt="50 Ohm" width=300>
+
 ___
 
 ### **Lange Coupler**
 
 By defining the wanted couling coefficient k, one can calculate Z<sub>0even</sub> and Z<sub>0odd</sub>, which represent the equivalent Z<sub>even</sub> and Z<sub>odd</sub> for a differential pair. For the Lange </br> coupler they have specific expressions (Eq. 7.100a and 7.100b in Pozar. D, "Microwave Engineering", 4th Ed., pag. 362).</br> 
 Then, by inputing Z<sub>0even</sub> and Z<sub>0odd</sub> in e.g. *Kicad Calculator*, **width** and **spacing** are determined. </br>
-Regarding the modelling, still from the calculator e<sub>eff_even</sub> and e<sub>eff_odd</sub> are also determined, with the working frequency they determine the time delay of the line, </br> while Z<sub>e4</sub>
- and Z<sub>o4</sub> represent the impedances value to provide to the 4 conductors model.
+Regarding the modelling, still from the calculator e<sub>eff_even</sub> and e<sub>eff_odd</sub> are also determined, with the working frequency they determine the time delay of the line, </br> while Z<sub>e4</sub> and Z<sub>o4</sub> represent the impedances value to provide to the 4 conductors model.
 
 ___
 ### **Lange 6 dB**
@@ -65,11 +67,11 @@ ___
 ___
 ### **Results**
 
-| Design        | k  [(-)dB/-] | Z<sub>0e</sub>  [Ohm] | Z<sub>0o</sub>  [Ohm] | Width [mm]     | Spacing [mm]   | Length [mm] | Z<sub>e4</sub>  [Ohm] | Z<sub>o4</sub> [Ohm] | er<sub>e</sub> | er<sub>o</sub>   |
+| Design        | k  [dB/-] | Z<sub>0e</sub>  [Ohm] | Z<sub>0o</sub>  [Ohm] | Width [mm]     | Spacing [mm]   | Length [mm] | Z<sub>e4</sub>  [Ohm] | Z<sub>o4</sub> [Ohm] | er<sub>e</sub> | er<sub>o</sub>   |
 |:-------------:|:------------:|:---------------------:|:---------------------:|:--------------:|:--------------:|:-----------:|:----------------------:|:--------------------:|:--------------:|:---------------:|
-| Lange 6dB     |  -6 /-0.50   | 142.67                | 67.88                 | 0.45           | 0.45           | 45          | 86.74                  | 28.82                | 3.27           | 2.83            |
-| Lange 10dB    | -10 /-0.32   | 123.68                | 79.85                 | 0.50           | 0.98           | 45          | 69.37                  | 36.04                | 3.30           | 2.87            |
-| DiffPair 10dB | -10 /-0.32   | 69.37                 | 36.04                 | 1.98           | 0.25           | 45          | 68.37                  | 36.03                | 3.63           | 2.95            | 
+| Lange 6dB     |  6 /0.50     | 142.67                | 67.88                 | 0.45           | 0.45           | 45          | 86.74                  | 28.82                | 3.27           | 2.83            |
+| Lange 10dB    | 10 /0.32     | 123.68                | 79.85                 | 0.50           | 0.98           | 45          | 69.37                  | 36.04                | 3.30           | 2.87            |
+| DiffPair 10dB | 10 /0.32     | 69.37                 | 36.04                 | 1.98           | 0.25           | 45          | 68.37                  | 36.03                | 3.63           | 2.95            | 
 
 ___
 
@@ -80,7 +82,7 @@ This repository provides fabrication-ready outputs only:
 - Gerber and drill files
 - Pick-and-place / position files
 - Bill of Materials (BOM)
-- CAD files
+- CAD files (FCStd)
 
 Editable KiCad source files are not included.
 
