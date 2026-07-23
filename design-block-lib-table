@@ -1,5 +1,0 @@
-(design_block_lib_table
-  (version 7)
-  (lib (name "DD_Solve_Labs_Graphics")(type "KiCad")(uri "${KIPRJMOD}/Design_Blocks/DD_Solve_Labs_Graphics.kicad_blocks")(options "")(descr "Contains Logo, qr-code and controlled text labels"))
-  (lib (name "DD_Solve_Labs_Default_Sheets")(type "KiCad")(uri "${KIPRJMOD}/Design_Blocks/DD_Solve_Labs_Default_Sheets.kicad_blocks")(options "")(descr "This block contains the default sheets of the template"))
-)

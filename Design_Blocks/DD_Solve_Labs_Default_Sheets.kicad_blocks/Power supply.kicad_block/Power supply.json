@@ -1,7 +1,0 @@
-{
-"description": "Placeholder for power supply symbols and schmes",
-"keywords": "power, supply, vcc, vss, gnd",
-"fields": {
-"Name": "power_supply"
-}
-}
