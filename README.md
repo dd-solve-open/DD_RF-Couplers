@@ -8,7 +8,7 @@ ___
 ___
 ### **Project Description**
 
-This prohect is about the design, electrical simulation and testing of three types of RF couplers:
+This project is about the design, electrical simulation and testing of three types of RF couplers:
 
 1. Lange for 6 dB coupling
 2. Lange *Unfolded* for 10 dB coupling
