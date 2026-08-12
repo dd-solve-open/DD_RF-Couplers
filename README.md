@@ -74,6 +74,11 @@ ___
 | DiffPair 10dB | 10 /0.32     | 69.37                 | 36.04                 | 1.98           | 0.25           | 45          | 68.37                  | 36.03                | 3.63           | 2.95            | 
 
 ___
+### **Simulated and measured comparison**
+
+<img src="readme_images/Simulations_Measurements_comparison.PNG" alt="coupling comparison" width=300>
+
+___
 
 ## Design Files Provided
 
